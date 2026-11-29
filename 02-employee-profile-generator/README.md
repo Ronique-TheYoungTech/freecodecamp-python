@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 11
+**Status:** In progress, step 11 passed (61% complete)
 
 ## What it does
 
@@ -18,16 +18,11 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 
 ## Output so far
 
-None at the moment. Step 6 had me remove every `print()` call to clean up the terminal, so the code builds `full_name` and `address` without displaying them.
-
-Output before the cleanup:
-
 ```
-John
-Doe
-John Doe
-123 Main Street, Apartment 4B
+John Doe is 28 years old
 ```
+
+(Step 6 removed the earlier `print()` calls; step 11 added this one back.)
 
 ## Reading my first error (step 9)
 
@@ -91,3 +86,5 @@ Step 8 passing (Nov 29, 2026, 4:06 PM ET, system clock visible): [screenshots/st
 Step 9 passing with the expected TypeError (Nov 29, 2026, 4:08 PM ET, system clock visible): [screenshots/step-09-pass.png](screenshots/step-09-pass.png)
 
 Step 10 passing (Nov 29, 2026, 4:10 PM ET, system clock visible): [screenshots/step-10-pass.png](screenshots/step-10-pass.png)
+
+Step 11 passing (Nov 29, 2026, 4:15 PM ET, system clock visible): [screenshots/step-11-pass.png](screenshots/step-11-pass.png)
