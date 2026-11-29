@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 16 passed (89% complete)
+**Status:** In progress, step 17 passed (94% complete)
 
 ## What it does
 
@@ -25,6 +25,8 @@ John Doe is 28 years old
 Experience: 5 years
 Employee: John Doe | Age: 28 | Position: Data Analyst | Salary: $75000
 DEV
+2026
+JD
 ```
 
 (Step 6 removed the earlier `print()` calls; step 11 added this one back.)
@@ -124,3 +126,5 @@ Step 14 passing (Nov 29, 2026, 4:36 PM ET, system clock visible): [screenshots/s
 Step 15 passing (Nov 29, 2026, 4:41 PM ET, system clock visible): [screenshots/step-15-pass.png](screenshots/step-15-pass.png)
 
 Step 16 passing (Nov 29, 2026, 4:46 PM ET, system clock visible): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)
+
+Step 17 passing on the first try, slicing from the middle of a string (Nov 29, 2026, 4:49 PM ET, system clock visible): [screenshots/step-17-pass.png](screenshots/step-17-pass.png)
