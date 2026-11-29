@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 8
+**Status:** In progress, step 8 passed (44% complete)
 
 ## What it does
 
@@ -62,3 +62,5 @@ Step 5 passing (Nov 29, 2026, 3:59 PM ET, system clock visible): [screenshots/st
 Step 6 passing (Nov 29, 2026, 4:00 PM ET, system clock visible): [screenshots/step-06-pass.png](screenshots/step-06-pass.png)
 
 Step 7 passing (Nov 29, 2026, 4:03 PM ET, system clock visible): [screenshots/step-07-pass.png](screenshots/step-07-pass.png)
+
+Step 8 passing (Nov 29, 2026, 4:06 PM ET, system clock visible): [screenshots/step-08-pass.png](screenshots/step-08-pass.png)
