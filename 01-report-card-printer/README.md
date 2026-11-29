@@ -25,4 +25,4 @@ True
 
 ## Proof
 
-Screenshot of my code running in the freeCodeCamp editor: [screenshots/step-10.png](screenshots/step-10.png)
+Screenshot of my code running in the freeCodeCamp editor, taken Nov 29, 2026 at 3:28 PM ET (system clock visible in the taskbar): [screenshots/step-10.png](screenshots/step-10.png)
