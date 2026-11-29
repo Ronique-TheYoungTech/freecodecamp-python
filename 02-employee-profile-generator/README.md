@@ -46,11 +46,12 @@ John Doe
   - **Rule I took from it:** Same lesson as step 3. Separators (spaces, commas) are data, so they go inside the quotes. Also: strings are immutable, so `+=` doesn't change the old string; it builds a new one and points `address` at it.
 
 - **Step 8 (building a sentence):** I got as far as `employee_info = full_name` and didn't know how to add the word `is` with a space before and after it.
-  - **What I was missing:** the word and both spaces are one string, `' is '`, joined on with `+`.
+  - **Second attempt:** `employee_info = full_name + 'is'`. Right idea, but I left out both spaces, which would print `John Doeis`.
+  - **What I was missing:** the word and both spaces are one string, `' is '`, joined on with `+`. The instructions said "preceded and followed by a space," and I skimmed past it.
   - **Fix:** `employee_info = full_name + ' is '`
   - **Rule I took from it:** Third time for this one. Words and spaces that should appear in the output go inside the quotes, as their own piece.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png)
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
