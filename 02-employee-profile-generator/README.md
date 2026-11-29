@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 13 passed (72% complete)
+**Status:** In progress, at step 14
 
 ## What it does
 
@@ -76,7 +76,12 @@ TypeError: can only concatenate str (not "int") to str
   - **Fix:** `print(experience_info)`, which shows `Experience: 5 years`.
   - **Rule I took from it:** When names look alike, check which one holds the value I actually want to show.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png)
+- **Step 14 (expanding the f-string):** I wrote `f'Employee: {full_name}' + Employee: [name] | Age: [age]`, pasting the example format onto the end, outside the quotes. Python stopped with `SyntaxError: invalid syntax`.
+  - **Why it was wrong:** two problems. The extra text sat outside any quotes, so Python tried to read it as code and couldn't. And `[name]` and `[age]` were placeholders in the instructions meaning "put the real value here," not text to copy.
+  - **Fix:** keep everything inside one f-string and put the variables in curly braces: `employee_card = f'Employee: {full_name} | Age: {employee_age}'`
+  - **Rule I took from it:** With an f-string, the whole sentence lives inside one set of quotes, and every value goes in `{}`. No `+` needed. A `SyntaxError` means Python couldn't even read the line, unlike a `TypeError`, where it read it but the types didn't fit.
+
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
