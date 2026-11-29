@@ -8,8 +8,14 @@ Where I extended a project past the guided steps, the project README says what I
 
 | # | Project | Type | Concepts | Status |
 |---|---------|------|----------|--------|
-| [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | In progress (step 10) |
+| [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | Complete on freeCodeCamp (repo has code through step 10) |
 | [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
+
+## Current progress
+
+As of Nov 29, 2026, 4:58 PM ET: **46 of 590** Python certification steps, **45 of 146** in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, and Build an Employee Profile Generator.
+
+Screenshot from my freeCodeCamp dashboard, system clock visible: [progress/2026-11-29-progress.png](progress/2026-11-29-progress.png)
 
 ## How this repo is maintained
 

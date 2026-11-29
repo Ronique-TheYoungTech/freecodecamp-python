@@ -1,7 +1,7 @@
 # 01 — Build a Report Card Printer
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 10
+**Status:** Complete on freeCodeCamp (see the [progress screenshot](../progress/2026-11-29-progress.png)). The code below is from step 10; I didn't capture the final version.
 
 ## What it does
 
