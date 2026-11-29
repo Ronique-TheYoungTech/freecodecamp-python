@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 15 passed (83% complete)
+**Status:** In progress, at step 16
 
 ## What it does
 
@@ -15,6 +15,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Appending to a string with the augmented assignment operator `+=`
 - Storing a number as an integer (`employee_age = 28`, no quotes) rather than as text
 - Converting a number to text with `str()` so it can be joined to a string
+- String slicing with `string[start:stop]` (start included, stop excluded)
 - f-strings: putting variables straight into text with `f'...{variable}...'`, a cleaner alternative to `+` and `str()`
 
 ## Output so far
@@ -88,7 +89,12 @@ TypeError: can only concatenate str (not "int") to str
   - **Fix:** create `position = 'Data Analyst'` and `salary = 75000`, then `employee_card = f'Employee: {full_name} | Age: {employee_age} | Position: {position} | Salary: ${salary}'`, then `print(employee_card)`.
   - **Rule I took from it:** Count the changes a step asks for before I start (this one asked for four), and make sure every opening quote has a closing one.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png), [step 15, second try](screenshots/step-15-stuck-2.png)
+- **Step 16 (slicing):** I sliced correctly, `department = employee_code[0:3]`, but printed `employee_code` instead of `department`, so the terminal showed the whole code `DEV-2026-JD-001` instead of `DEV`.
+  - **Why it was wrong:** same as step 12. I printed the original variable, not the new one I'd just built from it.
+  - **Fix:** `print(department)`
+  - **Rule I took from it:** After creating a new variable, the print almost always wants that new one. Check the last line of the instructions for which name to print.
+
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png), [step 15, second try](screenshots/step-15-stuck-2.png), [step 16](screenshots/step-16-stuck.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
