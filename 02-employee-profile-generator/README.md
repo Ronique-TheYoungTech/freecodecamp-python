@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 4 passed (22% complete)
+**Status:** In progress, at step 5
 
 ## What it does
 
@@ -12,6 +12,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - String concatenation with the `+` operator
 - Building new values from existing variables
 - Storing and printing string data in new variables
+- Appending to a string with the augmented assignment operator `+=`
 
 ## Output so far
 
@@ -34,7 +35,12 @@ John Doe
   - **Fix:** `full_name = first_name + ' ' + last_name`
   - **Rule I took from it:** If I want something in the output, it has to be in the data (inside quotes), not just in how I format the code.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png)
+- **Step 5 (augmented assignment `+=`):** I wrote `address += 'Apartment 4B'` and got `123 Main StreetApartment 4B`, with nothing separating the street and the apartment.
+  - **Why it was wrong:** `+=` glues the new text onto the end exactly as written, the same as `+`. The step asked for `', Apartment 4B'`, and the comma and space are part of that string.
+  - **Fix:** `address += ', Apartment 4B'`
+  - **Rule I took from it:** Same lesson as step 3. Separators (spaces, commas) are data, so they go inside the quotes. Also: strings are immutable, so `+=` doesn't change the old string; it builds a new one and points `address` at it.
+
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
