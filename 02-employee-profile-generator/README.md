@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 5
+**Status:** In progress, step 5 passed (28% complete)
 
 ## What it does
 
@@ -20,7 +20,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 John
 Doe
 John Doe
-123 Main Street
+123 Main Street, Apartment 4B
 ```
 
 ## What tripped me up
@@ -45,3 +45,5 @@ Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screensho
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
 Step 4 passing (Nov 29, 2026, 3:55 PM ET, system clock visible): [screenshots/step-04-pass.png](screenshots/step-04-pass.png)
+
+Step 5 passing (Nov 29, 2026, 3:59 PM ET, system clock visible): [screenshots/step-05-pass.png](screenshots/step-05-pass.png)
