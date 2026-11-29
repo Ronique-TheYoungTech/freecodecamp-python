@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 9 passed (50% complete)
+**Status:** In progress, step 10 passed (56% complete)
 
 ## What it does
 
@@ -14,6 +14,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Storing and printing string data in new variables
 - Appending to a string with the augmented assignment operator `+=`
 - Storing a number as an integer (`employee_age = 28`, no quotes) rather than as text
+- Converting a number to text with `str()` so it can be joined to a string
 
 ## Output so far
 
@@ -42,7 +43,7 @@ TypeError: can only concatenate str (not "int") to str
 - **What kind:** `TypeError`, meaning a value was the wrong data type for the operation.
 - **Why:** `+` can join a string to a string, but `employee_age` is the integer `28`, not text. Python won't guess, so it stops.
 
-The current `main.py` stops with this error on purpose; step 10 fixes it.
+**Fix (step 10):** convert the number to text first with `str()`: `employee_info = full_name + ' is ' + str(employee_age)`. `employee_info` now holds `John Doe is 28`.
 
 ## What tripped me up
 
@@ -82,3 +83,5 @@ Step 7 passing (Nov 29, 2026, 4:03 PM ET, system clock visible): [screenshots/st
 Step 8 passing (Nov 29, 2026, 4:06 PM ET, system clock visible): [screenshots/step-08-pass.png](screenshots/step-08-pass.png)
 
 Step 9 passing with the expected TypeError (Nov 29, 2026, 4:08 PM ET, system clock visible): [screenshots/step-09-pass.png](screenshots/step-09-pass.png)
+
+Step 10 passing (Nov 29, 2026, 4:10 PM ET, system clock visible): [screenshots/step-10-pass.png](screenshots/step-10-pass.png)
