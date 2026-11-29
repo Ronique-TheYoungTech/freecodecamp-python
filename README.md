@@ -8,7 +8,7 @@ Where I extended a project past the guided steps, the project README says what I
 
 | # | Project | Type | Concepts | Status |
 |---|---------|------|----------|--------|
-| 01 | Build a Report Card Printer | Workshop | Primitive data types, variables, `print()` | In progress |
+| [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | In progress (step 10) |
 
 ## Certification
 
