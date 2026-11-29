@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 3 passed (17% complete)
+**Status:** In progress, step 4 passed (22% complete)
 
 ## What it does
 
@@ -11,6 +11,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 
 - String concatenation with the `+` operator
 - Building new values from existing variables
+- Storing and printing string data in new variables
 
 ## Output so far
 
@@ -18,6 +19,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 John
 Doe
 John Doe
+123 Main Street
 ```
 
 ## What tripped me up
@@ -35,3 +37,5 @@ John Doe
 Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
+
+Step 4 passing (Nov 29, 2026, 3:55 PM ET, system clock visible): [screenshots/step-04-pass.png](screenshots/step-04-pass.png)
