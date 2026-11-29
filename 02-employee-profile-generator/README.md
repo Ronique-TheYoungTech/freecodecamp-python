@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 12 passed (67% complete)
+**Status:** In progress, step 13 passed (72% complete)
 
 ## What it does
 
@@ -15,6 +15,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Appending to a string with the augmented assignment operator `+=`
 - Storing a number as an integer (`employee_age = 28`, no quotes) rather than as text
 - Converting a number to text with `str()` so it can be joined to a string
+- f-strings: putting variables straight into text with `f'...{variable}...'`, a cleaner alternative to `+` and `str()`
 
 ## Output so far
 
@@ -96,3 +97,5 @@ Step 10 passing (Nov 29, 2026, 4:10 PM ET, system clock visible): [screenshots/s
 Step 11 passing (Nov 29, 2026, 4:15 PM ET, system clock visible): [screenshots/step-11-pass.png](screenshots/step-11-pass.png)
 
 Step 12 passing (Nov 29, 2026, 4:18 PM ET, system clock visible): [screenshots/step-12-pass.png](screenshots/step-12-pass.png)
+
+Step 13 passing, first first-try f-string (Nov 29, 2026, 4:29 PM ET, system clock visible): [screenshots/step-13-pass.png](screenshots/step-13-pass.png)
