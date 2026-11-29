@@ -1,7 +1,7 @@
 # 01 — Build a Report Card Printer
 
 **Type:** Workshop (guided)
-**Status:** Complete on freeCodeCamp (see the [progress screenshot](../progress/2026-11-29-progress.png)). The code below is from step 10; I didn't capture the final version.
+**Status:** Complete, all 10 steps (see the [completed steps screenshot](../progress/2026-11-29-workshop-steps.png)). Step 10 was the final step. My step 10 screenshot was taken before I added its last line, `print(score, type(score))`, so the code below stops one line short of the finished version.
 
 ## What it does
 
