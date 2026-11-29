@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 17 passed (94% complete)
+**Status:** In progress, at step 18 (final step)
 
 ## What it does
 
@@ -16,6 +16,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Storing a number as an integer (`employee_age = 28`, no quotes) rather than as text
 - Converting a number to text with `str()` so it can be joined to a string
 - String slicing with `string[start:stop]` (start included, stop excluded)
+- Negative indexing: `[-3:]` takes the last three characters
 - f-strings: putting variables straight into text with `f'...{variable}...'`, a cleaner alternative to `+` and `str()`
 
 ## Output so far
@@ -97,7 +98,12 @@ TypeError: can only concatenate str (not "int") to str
   - **Fix:** `print(department)`
   - **Rule I took from it:** After creating a new variable, the print almost always wants that new one. Check the last line of the instructions for which name to print.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png), [step 15, second try](screenshots/step-15-stuck-2.png), [step 16](screenshots/step-16-stuck.png)
+- **Step 18 (negative slicing):** I wrote `last_three = string[-3:]`, copying the example's word `string` instead of using my actual variable. Python stopped with `NameError: name 'string' is not defined`.
+  - **Why it was wrong:** in the instructions, `string` was a stand-in for "whatever string you're slicing," just like `[name]` and `[position]` in steps 14 and 15. I have no variable called `string`, so Python didn't know what I meant.
+  - **Fix:** `last_three = employee_code[-3:]`, which gives `001`.
+  - **Rule I took from it:** Generic words in example syntax (`string`, `[name]`, `var`) are placeholders. Swap in my real variable. A `NameError` means I used a name Python has never seen. That's my third error type, after `TypeError` (wrong data type) and `SyntaxError` (can't read the line).
+
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png), [step 15, second try](screenshots/step-15-stuck-2.png), [step 16](screenshots/step-16-stuck.png), [step 18](screenshots/step-18-stuck.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
