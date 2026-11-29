@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 14
+**Status:** In progress, step 14 passed (78% complete)
 
 ## What it does
 
@@ -104,3 +104,5 @@ Step 11 passing (Nov 29, 2026, 4:15 PM ET, system clock visible): [screenshots/s
 Step 12 passing (Nov 29, 2026, 4:18 PM ET, system clock visible): [screenshots/step-12-pass.png](screenshots/step-12-pass.png)
 
 Step 13 passing, my first f-string, on the first try (Nov 29, 2026, 4:29 PM ET, system clock visible): [screenshots/step-13-pass.png](screenshots/step-13-pass.png)
+
+Step 14 passing (Nov 29, 2026, 4:36 PM ET, system clock visible): [screenshots/step-14-pass.png](screenshots/step-14-pass.png)
