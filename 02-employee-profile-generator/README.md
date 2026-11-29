@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 16
+**Status:** In progress, step 16 passed (89% complete)
 
 ## What it does
 
@@ -24,6 +24,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 John Doe is 28 years old
 Experience: 5 years
 Employee: John Doe | Age: 28 | Position: Data Analyst | Salary: $75000
+DEV
 ```
 
 (Step 6 removed the earlier `print()` calls; step 11 added this one back.)
@@ -121,3 +122,5 @@ Step 13 passing, my first f-string, on the first try (Nov 29, 2026, 4:29 PM ET, 
 Step 14 passing (Nov 29, 2026, 4:36 PM ET, system clock visible): [screenshots/step-14-pass.png](screenshots/step-14-pass.png)
 
 Step 15 passing (Nov 29, 2026, 4:41 PM ET, system clock visible): [screenshots/step-15-pass.png](screenshots/step-15-pass.png)
+
+Step 16 passing (Nov 29, 2026, 4:46 PM ET, system clock visible): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)

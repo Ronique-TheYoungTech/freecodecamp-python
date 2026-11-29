@@ -9,7 +9,7 @@ Where I extended a project past the guided steps, the project README says what I
 | # | Project | Type | Concepts | Status |
 |---|---------|------|----------|--------|
 | [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | In progress (step 12 done, 67%) |
-| [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, `TypeError`, f-strings, slicing | In progress (step 16) |
+| [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, `TypeError`, f-strings, slicing | In progress (step 16 done, 89%) |
 
 ## How this repo is maintained
 
