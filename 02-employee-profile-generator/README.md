@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 18 (final step)
+**Status:** Complete (Nov 29, 2026), all 18 steps
 
 ## What it does
 
@@ -19,7 +19,7 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Negative indexing: `[-3:]` takes the last three characters
 - f-strings: putting variables straight into text with `f'...{variable}...'`, a cleaner alternative to `+` and `str()`
 
-## Output so far
+## Final output
 
 ```
 John Doe is 28 years old
@@ -28,6 +28,7 @@ Employee: John Doe | Age: 28 | Position: Data Analyst | Salary: $75000
 DEV
 2026
 JD
+001
 ```
 
 (Step 6 removed the earlier `print()` calls; step 11 added this one back.)
@@ -134,3 +135,5 @@ Step 15 passing (Nov 29, 2026, 4:41 PM ET, system clock visible): [screenshots/s
 Step 16 passing (Nov 29, 2026, 4:46 PM ET, system clock visible): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)
 
 Step 17 passing on the first try, slicing from the middle of a string (Nov 29, 2026, 4:49 PM ET, system clock visible): [screenshots/step-17-pass.png](screenshots/step-17-pass.png)
+
+Workshop complete, 100% (Nov 29, 2026, 4:56 PM ET, system clock visible): [screenshots/step-18-complete.png](screenshots/step-18-complete.png)
