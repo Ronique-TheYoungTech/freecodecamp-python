@@ -70,10 +70,11 @@ TypeError: can only concatenate str (not "int") to str
 
 - **Step 11 (finishing the sentence):** I added `+ ' employee_info '` to the end instead of `+ ' years old'`, and I hadn't added the `print()` yet.
   - **Why it was wrong:** putting a variable's name inside quotes turns it into plain text. Python would print the words "employee_info", not the value. It's the reverse of my step 2 mistake: there I typed values where a variable belonged; here I put a variable name where text belonged.
+  - **Second attempt:** I added `print(employee_info)` but left `' employee_info '` in place. The output proved the problem: `John Doe is 28 employee_info`. Python printed the quoted name as literal text.
   - **Fix:** `employee_info = full_name + ' is ' + str(employee_age) + ' years old'`, then `print(employee_info)` on its own line.
   - **Rule I took from it:** Quotes mean "this exact text." No quotes means "the value stored under this name."
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png)
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
