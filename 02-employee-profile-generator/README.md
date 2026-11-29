@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 8 passed (44% complete)
+**Status:** In progress, step 9 passed (50% complete)
 
 ## What it does
 
@@ -27,6 +27,22 @@ Doe
 John Doe
 123 Main Street, Apartment 4B
 ```
+
+## Reading my first error (step 9)
+
+Step 9 had me add `employee_age` to the end of `employee_info` on purpose, to trigger an error:
+
+```
+Traceback (most recent call last):
+  File "main.py", line 7, in <module>
+TypeError: can only concatenate str (not "int") to str
+```
+
+- **Where:** line 7, the `employee_info` line.
+- **What kind:** `TypeError`, meaning a value was the wrong data type for the operation.
+- **Why:** `+` can join a string to a string, but `employee_age` is the integer `28`, not text. Python won't guess, so it stops.
+
+The current `main.py` stops with this error on purpose; step 10 fixes it.
 
 ## What tripped me up
 
@@ -64,3 +80,5 @@ Step 6 passing (Nov 29, 2026, 4:00 PM ET, system clock visible): [screenshots/st
 Step 7 passing (Nov 29, 2026, 4:03 PM ET, system clock visible): [screenshots/step-07-pass.png](screenshots/step-07-pass.png)
 
 Step 8 passing (Nov 29, 2026, 4:06 PM ET, system clock visible): [screenshots/step-08-pass.png](screenshots/step-08-pass.png)
+
+Step 9 passing with the expected TypeError (Nov 29, 2026, 4:08 PM ET, system clock visible): [screenshots/step-09-pass.png](screenshots/step-09-pass.png)
