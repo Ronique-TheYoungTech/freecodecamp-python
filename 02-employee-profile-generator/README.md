@@ -1,7 +1,7 @@
 # 02 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 5 passed (28% complete)
+**Status:** In progress, step 6 passed (33% complete)
 
 ## What it does
 
@@ -15,6 +15,10 @@ Builds an employee profile from separate pieces of data stored in variables, sta
 - Appending to a string with the augmented assignment operator `+=`
 
 ## Output so far
+
+None at the moment. Step 6 had me remove every `print()` call to clean up the terminal, so the code builds `full_name` and `address` without displaying them.
+
+Output before the cleanup:
 
 ```
 John
@@ -47,3 +51,5 @@ Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](scre
 Step 4 passing (Nov 29, 2026, 3:55 PM ET, system clock visible): [screenshots/step-04-pass.png](screenshots/step-04-pass.png)
 
 Step 5 passing (Nov 29, 2026, 3:59 PM ET, system clock visible): [screenshots/step-05-pass.png](screenshots/step-05-pass.png)
+
+Step 6 passing (Nov 29, 2026, 4:00 PM ET, system clock visible): [screenshots/step-06-pass.png](screenshots/step-06-pass.png)
