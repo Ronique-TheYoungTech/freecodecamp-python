@@ -11,6 +11,12 @@ Where I extended a project past the guided steps, the project README says what I
 | [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | In progress (step 10) |
 | [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, variables | In progress (step 6) |
 
+## How this repo is maintained
+
+I write and run all of the code myself in the freeCodeCamp editor. Screenshots with my system clock visible show each step passing, and "stuck" screenshots show where I got it wrong before fixing it.
+
+I use Claude, an AI assistant, to handle the git commits and to help write up each project's notes from my screenshots. That's why commits are co-authored with Claude. The mistakes, fixes and code are mine; the write-ups are drafted with AI help.
+
 ## Certification
 
 _Verified certification link will be added here on completion._
