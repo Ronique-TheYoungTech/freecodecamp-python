@@ -82,11 +82,12 @@ TypeError: can only concatenate str (not "int") to str
   - **Rule I took from it:** With an f-string, the whole sentence lives inside one set of quotes, and every value goes in `{}`. No `+` needed. A `SyntaxError` means Python couldn't even read the line, unlike a `TypeError`, where it read it but the types didn't fit.
 
 - **Step 15 (final card):** I extended the f-string but copied `[position]` and `[salary]` literally, left off the closing quote, and hadn't created the `position` and `salary` variables or added the `print()`. Python stopped with `SyntaxError: unterminated string literal`.
+  - **Second attempt:** I added `position = 'Data Analyst'` and `salary = 75000` correctly (two of the four changes), but the `employee_card` line still had the square brackets and no closing quote, so the same `SyntaxError` came back.
   - **Why it was wrong:** "unterminated string literal" means a string was opened with `'` and never closed, so Python couldn't tell where the text ended. The square brackets repeated my step 14 mistake: placeholders in the instructions mean "put the variable here," which in an f-string means `{}`.
   - **Fix:** create `position = 'Data Analyst'` and `salary = 75000`, then `employee_card = f'Employee: {full_name} | Age: {employee_age} | Position: {position} | Salary: ${salary}'`, then `print(employee_card)`.
   - **Rule I took from it:** Count the changes a step asks for before I start (this one asked for four), and make sure every opening quote has a closing one.
 
-Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png)
+Screenshots of the attempts where I got stuck (Nov 29, 2026): [step 2](screenshots/step-02-stuck.png), [step 3](screenshots/step-03-stuck.png), [step 5](screenshots/step-05-stuck.png), [step 8](screenshots/step-08-stuck.png), [step 8, second try](screenshots/step-08-stuck-2.png), [step 11](screenshots/step-11-stuck.png), [step 11, second try](screenshots/step-11-stuck-2.png), [step 12](screenshots/step-12-stuck.png), [step 14](screenshots/step-14-stuck.png), [step 15](screenshots/step-15-stuck.png), [step 15, second try](screenshots/step-15-stuck-2.png)
 
 Step 3 passing after the fix (Nov 29, 2026): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
