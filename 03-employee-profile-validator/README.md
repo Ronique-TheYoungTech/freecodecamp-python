@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 8 passed (36% complete)
+**Status:** In progress, step 9 passed (41% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -14,6 +14,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.find()`: returns the index (position) of the first match in a string
 - Slicing with a variable as the stop point: `email[:at_position]`
 - The `in` keyword: `'@' in email` gives `True` or `False`
+- `.title()`: capitalizes the first letter of each word
 
 ## What tripped me up
 
@@ -72,6 +73,8 @@ Step 8 second attempt (Nov 30, 2026, 6:07 PM ET): [screenshots/step-08-stuck-2.p
 
 Step 8 third attempt (Nov 30, 2026, 6:10 PM ET): [screenshots/step-08-stuck-3.png](screenshots/step-08-stuck-3.png)
 
-Step 8 passing (Nov 30, 2026, 6:12 PM ET): [screenshots/step-08-pass.png](screenshots/step-08-pass.png). When I retyped `messy_name` I used one space on each side instead of the two step 7 asked for; the checker accepted it, but I need to restore the two spaces.
+Step 8 passing (Nov 30, 2026, 6:12 PM ET): [screenshots/step-08-pass.png](screenshots/step-08-pass.png). When I retyped `messy_name` I used one space on each side instead of the two step 7 asked for; the checker accepted it, but I restored the two spaces before step 9.
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
+
+Step 9 passing on the first try, with the two spaces restored (Nov 30, 2026, 6:21 PM ET): [screenshots/step-09-pass.png](screenshots/step-09-pass.png)
