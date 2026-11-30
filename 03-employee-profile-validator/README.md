@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 7 passed (32% complete)
+**Status:** In progress, at step 8
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -35,6 +35,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** `.find()` returns a position (`13`), not `True`/`False`; the step was teaching `in`, which answers yes or no. And `{True}` always prints True whatever the email holds. That's my hardcoding habit again, the third time in this workshop.
   - **Fix:** `has_at = '@' in email`, then `print(f'Has @ symbol: {has_at}')`.
   - **Rule I took from it:** Use the tool the step introduces. Inside `{}` goes the variable I created, never the answer.
+- **Step 8 (quotes inside a string):** I printed `messy_name` on its own, so the output was just the name, without the `Original name: ` label or the single quotes around it.
+  - **Why it was wrong:** the step wanted a labeled line with visible quotes around the name, so the extra spaces show. That needs an f-string. And because the output contains single quotes, the f-string itself has to be wrapped in double quotes. Otherwise Python thinks the string ends at the first inner `'`.
+  - **Fix:** `print(f"Original name: '{messy_name}'")`
+  - **Rule I took from it:** To show one kind of quote in the output, wrap the string in the other kind.
 
 ## Proof
 
@@ -59,5 +63,7 @@ Step 5 passing (Nov 30, 2026, 4:43 PM ET): [screenshots/step-05-pass.png](screen
 Step 6 passing on the first try, applying `in` on my own (Nov 30, 2026, 4:55 PM ET): [screenshots/step-06-pass.png](screenshots/step-06-pass.png)
 
 Step 7 passing on the first try, a messy string with leading and trailing spaces (Nov 30, 2026, 6:04 PM ET): [screenshots/step-07-pass.png](screenshots/step-07-pass.png)
+
+Step 8 stuck (Nov 30, 2026, 6:05 PM ET): [screenshots/step-08-stuck.png](screenshots/step-08-stuck.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
