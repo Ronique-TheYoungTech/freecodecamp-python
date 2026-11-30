@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 2 passed (9% complete)
+**Status:** In progress, at step 3
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -11,6 +11,7 @@ Works with an employee's email address to practice Python's built-in string meth
 ## What I'm practicing
 
 - Python string methods
+- `.find()`: returns the index (position) of the first match in a string
 
 ## What tripped me up
 
@@ -18,11 +19,17 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** same mistake as step 2 of the Employee Profile Generator. A hardcoded value only matches by coincidence; change `email` and the output wouldn't follow.
   - **Fix:** `print(f'Email: {email}')`
   - **Rule I took from it:** Correct-looking output isn't the test. The code has to get the value from the variable.
+- **Step 3 (`.find()`):** I assigned `at_position = email` (the whole email, not the position), hardcoded the answer as `print('Position of @:13')`, and called `email.find('@')` on a separate line where it wasn't stored anywhere.
+  - **Why it was wrong:** the method's result has to be saved in the variable, and the printed number has to come from that variable. Typing `13` by hand is the step 2 mistake again.
+  - **Fix:** `at_position = email.find('@')`, then print `at_position` inside an f-string in the format the step asks for.
+  - **Rule I took from it:** Call the method, store its result in a variable, print the variable. Never type the answer in myself.
 
 ## Proof
 
 Step 2 stuck (Nov 30, 2026, 11:59 AM ET): [screenshots/step-02-stuck.png](screenshots/step-02-stuck.png)
 
 Step 2 passing after the fix (Nov 30, 2026, 12:01 PM ET): [screenshots/step-02-pass.png](screenshots/step-02-pass.png)
+
+Step 3 stuck (Nov 30, 2026, 2:48 PM ET): [screenshots/step-03-stuck.png](screenshots/step-03-stuck.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
