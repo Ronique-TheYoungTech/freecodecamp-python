@@ -37,6 +37,7 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Rule I took from it:** Use the tool the step introduces. Inside `{}` goes the variable I created, never the answer.
 - **Step 8 (quotes inside a string):** I printed `messy_name` on its own, so the output was just the name, without the `Original name: ` label or the single quotes around it.
   - **Why it was wrong:** the step wanted a labeled line with visible quotes around the name, so the extra spaces show. That needs an f-string. And because the output contains single quotes, the f-string itself has to be wrapped in double quotes. Otherwise Python thinks the string ends at the first inner `'`.
+  - **Second attempt:** `print(f'Original name: {sARaH dAVis}')`. I put the name's value inside the braces instead of the variable name, and left out the single quotes. Python read `sARaH dAVis` as code and stopped with `SyntaxError: f-string: invalid syntax`.
   - **Fix:** `print(f"Original name: '{messy_name}'")`
   - **Rule I took from it:** To show one kind of quote in the output, wrap the string in the other kind.
 
@@ -65,5 +66,7 @@ Step 6 passing on the first try, applying `in` on my own (Nov 30, 2026, 4:55 PM 
 Step 7 passing on the first try, a messy string with leading and trailing spaces (Nov 30, 2026, 6:04 PM ET): [screenshots/step-07-pass.png](screenshots/step-07-pass.png)
 
 Step 8 stuck (Nov 30, 2026, 6:05 PM ET): [screenshots/step-08-stuck.png](screenshots/step-08-stuck.png)
+
+Step 8 second attempt (Nov 30, 2026, 6:07 PM ET): [screenshots/step-08-stuck-2.png](screenshots/step-08-stuck-2.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
