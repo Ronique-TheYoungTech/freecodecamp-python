@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 10 passed (45% complete)
+**Status:** In progress, at step 11
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -15,6 +15,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - Slicing with a variable as the stop point: `email[:at_position]`
 - The `in` keyword: `'@' in email` gives `True` or `False`
 - `.title()`: capitalizes the first letter of each word
+- `.lower()`: makes every letter lowercase
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -48,6 +49,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Second attempt:** `print(f"Cleaned name: {'Sarah Davis'}")`. I put the answer, with its quotes, inside the braces instead of the variable `clean_name`, so the output was right only by coincidence and the quotes didn't show.
   - **Fix:** `print(f"Cleaned name: '{clean_name}'")`
   - **Rule I took from it:** Read the expected output line before writing the print. The format is part of the task.
+- **Step 11 (cleaning an email with `.strip().lower()`):** the chain was right, but `messy_email` had one space on each side instead of two, and I printed both variables bare instead of in the `Original email: '...'` and `Cleaned email: '...'` format.
+  - **Why it was wrong:** the step spelled out two leading and two trailing spaces, and the expected output showed the labeled format. That's the same two details as steps 7 and 10.
+  - **Fix:** `messy_email = '  SARAH.DAVIS@COMPANY.COM  '`, then `print(f"Original email: '{messy_email}'")` and `print(f"Cleaned email: '{clean_email}'")`.
+  - **Rule I took from it:** Count the spaces the instructions ask for, and copy the output format from the example, not from memory.
 
 ## Proof
 
@@ -90,3 +95,5 @@ Step 10 stuck (Nov 30, 2026, 6:31 PM ET): [screenshots/step-10-stuck.png](screen
 Step 10 second attempt (Nov 30, 2026, 6:36 PM ET): [screenshots/step-10-stuck-2.png](screenshots/step-10-stuck-2.png)
 
 Step 10 passing (Nov 30, 2026, 6:37 PM ET): [screenshots/step-10-pass.png](screenshots/step-10-pass.png)
+
+Step 11 stuck (Nov 30, 2026, 6:43 PM ET): [screenshots/step-11-stuck.png](screenshots/step-11-stuck.png)
