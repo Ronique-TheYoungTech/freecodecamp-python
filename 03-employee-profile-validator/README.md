@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 9 passed (41% complete)
+**Status:** In progress, at step 10
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -15,6 +15,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - Slicing with a variable as the stop point: `email[:at_position]`
 - The `in` keyword: `'@' in email` gives `True` or `False`
 - `.title()`: capitalizes the first letter of each word
+- `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
 
@@ -42,6 +43,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Third attempt:** the print line was finally right, but I'd replaced the `messy_name = '  sARaH dAVis  '` line instead of adding below it. With the variable gone, Python stopped with `NameError: name 'messy_name' is not defined`.
   - **Fix:** keep `messy_name = '  sARaH dAVis  '`, then on the next line `print(f"Original name: '{messy_name}'")`
   - **Rule I took from it:** To show one kind of quote in the output, wrap the string in the other kind. And a variable has to be created before any line that uses it; a new step adds lines, it doesn't replace the old ones.
+- **Step 10 (chaining `.strip().title()`):** I chained the methods correctly on my own, `clean_name = messy_name.strip().title()`, but printed `clean_name` bare instead of in the labeled format `Cleaned name: 'Sarah Davis'`.
+  - **Why it was wrong:** same output format as step 8: a label plus single quotes around the value, so the f-string needs double quotes outside.
+  - **Fix:** `print(f"Cleaned name: '{clean_name}'")`
+  - **Rule I took from it:** Read the expected output line before writing the print. The format is part of the task.
 
 ## Proof
 
@@ -78,3 +83,5 @@ Step 8 passing (Nov 30, 2026, 6:12 PM ET): [screenshots/step-08-pass.png](screen
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
 
 Step 9 passing on the first try, with the two spaces restored (Nov 30, 2026, 6:21 PM ET): [screenshots/step-09-pass.png](screenshots/step-09-pass.png)
+
+Step 10 stuck (Nov 30, 2026, 6:31 PM ET): [screenshots/step-10-stuck.png](screenshots/step-10-stuck.png)
