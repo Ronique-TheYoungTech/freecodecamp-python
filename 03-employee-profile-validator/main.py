@@ -18,3 +18,8 @@ print(f"Original name: '{messy_name}'")
 
 clean_name = messy_name.strip().title()
 print(f"Cleaned name: '{clean_name}'")
+
+messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+print(f"Original email: '{messy_email}'")
+clean_email = messy_email.strip().lower()
+print(f"Cleaned email: '{clean_email}'")
