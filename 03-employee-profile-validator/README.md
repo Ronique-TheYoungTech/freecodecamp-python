@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 2
+**Status:** In progress, step 2 passed (9% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -22,5 +22,7 @@ Works with an employee's email address to practice Python's built-in string meth
 ## Proof
 
 Step 2 stuck (Nov 30, 2026, 11:59 AM ET): [screenshots/step-02-stuck.png](screenshots/step-02-stuck.png)
+
+Step 2 passing after the fix (Nov 30, 2026, 12:01 PM ET): [screenshots/step-02-pass.png](screenshots/step-02-pass.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
