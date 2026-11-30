@@ -51,6 +51,7 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Rule I took from it:** Read the expected output line before writing the print. The format is part of the task.
 - **Step 11 (cleaning an email with `.strip().lower()`):** the chain was right, but `messy_email` had one space on each side instead of two, and I printed both variables bare instead of in the `Original email: '...'` and `Cleaned email: '...'` format.
   - **Why it was wrong:** the step spelled out two leading and two trailing spaces, and the expected output showed the labeled format. That's the same two details as steps 7 and 10.
+  - **Second attempt:** fixed both prints, but line 22 still had one space on each side, so the checker still rejected `messy_email`.
   - **Fix:** `messy_email = '  SARAH.DAVIS@COMPANY.COM  '`, then `print(f"Original email: '{messy_email}'")` and `print(f"Cleaned email: '{clean_email}'")`.
   - **Rule I took from it:** Count the spaces the instructions ask for, and copy the output format from the example, not from memory.
 
@@ -97,3 +98,5 @@ Step 10 second attempt (Nov 30, 2026, 6:36 PM ET): [screenshots/step-10-stuck-2.
 Step 10 passing (Nov 30, 2026, 6:37 PM ET): [screenshots/step-10-pass.png](screenshots/step-10-pass.png)
 
 Step 11 stuck (Nov 30, 2026, 6:43 PM ET): [screenshots/step-11-stuck.png](screenshots/step-11-stuck.png)
+
+Step 11 second attempt (Nov 30, 2026, 6:47 PM ET): [screenshots/step-11-stuck-2.png](screenshots/step-11-stuck-2.png)
