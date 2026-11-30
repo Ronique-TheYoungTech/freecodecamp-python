@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 4 passed (18% complete)
+**Status:** In progress, at step 5
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -13,6 +13,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - Python string methods
 - `.find()`: returns the index (position) of the first match in a string
 - Slicing with a variable as the stop point: `email[:at_position]`
+- The `in` keyword: `'@' in email` gives `True` or `False`
 
 ## What tripped me up
 
@@ -30,6 +31,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Fix:** `username = email[:at_position]`, then `print(f'Username: {username}')`.
   - **What clicked:** `[number]` is indexing (one character); `[start:stop]` with a colon is slicing (a piece). A blank start means from the beginning.
   - **Rule I took from it:** New result, new variable name on the left. The slice can stop at a variable: `[:at_position]` means "everything before the @", wherever it is.
+- **Step 5 (the `in` keyword):** I wrote `has_at = email.find('@')` instead of using `in`, then printed `{True}` typed by hand instead of `{has_at}`.
+  - **Why it was wrong:** `.find()` returns a position (`13`), not `True`/`False`; the step was teaching `in`, which answers yes or no. And `{True}` always prints True whatever the email holds. That's my hardcoding habit again, the third time in this workshop.
+  - **Fix:** `has_at = '@' in email`, then `print(f'Has @ symbol: {has_at}')`.
+  - **Rule I took from it:** Use the tool the step introduces. Inside `{}` goes the variable I created, never the answer.
 
 ## Proof
 
@@ -46,5 +51,7 @@ Step 3 passing (Nov 30, 2026, 2:55 PM ET): [screenshots/step-03-pass.png](screen
 Step 4 stuck (Nov 30, 2026, 4:16 PM ET): [screenshots/step-04-stuck.png](screenshots/step-04-stuck.png)
 
 Step 4 passing (Nov 30, 2026, 4:30 PM ET): [screenshots/step-04-pass.png](screenshots/step-04-pass.png)
+
+Step 5 stuck (Nov 30, 2026, 4:41 PM ET): [screenshots/step-05-stuck.png](screenshots/step-05-stuck.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
