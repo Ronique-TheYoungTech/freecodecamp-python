@@ -38,8 +38,9 @@ Works with an employee's email address to practice Python's built-in string meth
 - **Step 8 (quotes inside a string):** I printed `messy_name` on its own, so the output was just the name, without the `Original name: ` label or the single quotes around it.
   - **Why it was wrong:** the step wanted a labeled line with visible quotes around the name, so the extra spaces show. That needs an f-string. And because the output contains single quotes, the f-string itself has to be wrapped in double quotes. Otherwise Python thinks the string ends at the first inner `'`.
   - **Second attempt:** `print(f'Original name: {sARaH dAVis}')`. I put the name's value inside the braces instead of the variable name, and left out the single quotes. Python read `sARaH dAVis` as code and stopped with `SyntaxError: f-string: invalid syntax`.
-  - **Fix:** `print(f"Original name: '{messy_name}'")`
-  - **Rule I took from it:** To show one kind of quote in the output, wrap the string in the other kind.
+  - **Third attempt:** the print line was finally right, but I'd replaced the `messy_name = '  sARaH dAVis  '` line instead of adding below it. With the variable gone, Python stopped with `NameError: name 'messy_name' is not defined`.
+  - **Fix:** keep `messy_name = '  sARaH dAVis  '`, then on the next line `print(f"Original name: '{messy_name}'")`
+  - **Rule I took from it:** To show one kind of quote in the output, wrap the string in the other kind. And a variable has to be created before any line that uses it; a new step adds lines, it doesn't replace the old ones.
 
 ## Proof
 
@@ -68,5 +69,7 @@ Step 7 passing on the first try, a messy string with leading and trailing spaces
 Step 8 stuck (Nov 30, 2026, 6:05 PM ET): [screenshots/step-08-stuck.png](screenshots/step-08-stuck.png)
 
 Step 8 second attempt (Nov 30, 2026, 6:07 PM ET): [screenshots/step-08-stuck-2.png](screenshots/step-08-stuck-2.png)
+
+Step 8 third attempt (Nov 30, 2026, 6:10 PM ET): [screenshots/step-08-stuck-3.png](screenshots/step-08-stuck-3.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
