@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 3
+**Status:** In progress, step 3 passed (14% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -34,5 +34,7 @@ Step 2 passing after the fix (Nov 30, 2026, 12:01 PM ET): [screenshots/step-02-p
 Step 3 stuck (Nov 30, 2026, 2:48 PM ET): [screenshots/step-03-stuck.png](screenshots/step-03-stuck.png)
 
 Step 3 second attempt, typo (Nov 30, 2026, 2:54 PM ET): [screenshots/step-03-stuck-2.png](screenshots/step-03-stuck-2.png)
+
+Step 3 passing (Nov 30, 2026, 2:55 PM ET): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
