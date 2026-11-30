@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 11 passed (50% complete)
+**Status:** In progress, at step 12
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -16,6 +16,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - The `in` keyword: `'@' in email` gives `True` or `False`
 - `.title()`: capitalizes the first letter of each word
 - `.lower()`: makes every letter lowercase
+- `.upper()`: makes every letter uppercase
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -54,6 +55,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Second attempt:** fixed both prints, but line 22 still had one space on each side, so the checker still rejected `messy_email`.
   - **Fix:** `messy_email = '  SARAH.DAVIS@COMPANY.COM  '`, then `print(f"Original email: '{messy_email}'")` and `print(f"Cleaned email: '{clean_email}'")`.
   - **Rule I took from it:** Count the spaces the instructions ask for, and copy the output format from the example, not from memory.
+- **Step 12 (`.upper()`):** I hardcoded `name_badge = 'SARAH DAVIS'`, then wrote `clean_name = name_badge.upper()`, which reversed the direction and overwrote `clean_name`. I also added single quotes to the print that the expected output doesn't have.
+  - **Why it was wrong:** the badge should be produced from `clean_name`, not typed in. The new variable goes on the left of `=`, and the method is called on the existing one on the right. This step's output format has no quotes.
+  - **Fix:** `name_badge = clean_name.upper()`, then `print(f'Name badge: {name_badge}')`.
+  - **Rule I took from it:** New variable on the left, existing variable plus method on the right. Check each step's output format fresh; it isn't always the same as the last one.
 
 ## Proof
 
@@ -102,3 +107,5 @@ Step 11 stuck (Nov 30, 2026, 6:43 PM ET): [screenshots/step-11-stuck.png](screen
 Step 11 second attempt (Nov 30, 2026, 6:47 PM ET): [screenshots/step-11-stuck-2.png](screenshots/step-11-stuck-2.png)
 
 Step 11 passing, halfway through the workshop (Nov 30, 2026, 6:51 PM ET): [screenshots/step-11-pass.png](screenshots/step-11-pass.png)
+
+Step 12 stuck (Nov 30, 2026, 6:55 PM ET): [screenshots/step-12-stuck.png](screenshots/step-12-stuck.png)
