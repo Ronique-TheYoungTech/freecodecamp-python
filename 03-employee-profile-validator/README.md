@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 5
+**Status:** In progress, step 5 passed (23% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -53,5 +53,7 @@ Step 4 stuck (Nov 30, 2026, 4:16 PM ET): [screenshots/step-04-stuck.png](screens
 Step 4 passing (Nov 30, 2026, 4:30 PM ET): [screenshots/step-04-pass.png](screenshots/step-04-pass.png)
 
 Step 5 stuck (Nov 30, 2026, 4:41 PM ET): [screenshots/step-05-stuck.png](screenshots/step-05-stuck.png)
+
+Step 5 passing (Nov 30, 2026, 4:43 PM ET): [screenshots/step-05-pass.png](screenshots/step-05-pass.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)
