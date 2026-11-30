@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 3 passed (14% complete)
+**Status:** In progress, at step 4
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -12,6 +12,7 @@ Works with an employee's email address to practice Python's built-in string meth
 
 - Python string methods
 - `.find()`: returns the index (position) of the first match in a string
+- Slicing with a variable as the stop point: `email[:at_position]`
 
 ## What tripped me up
 
@@ -24,6 +25,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Fix:** `at_position = email.find('@')`, then print `at_position` inside an f-string in the format the step asks for.
   - **Second attempt:** the code structure was right, but I typed `Postion` instead of `Position`. The checker compares the output character by character, so one missing letter failed it.
   - **Rule I took from it:** Call the method, store its result in a variable, print the variable. Never type the answer in myself. And compare my output to the expected output letter by letter before checking.
+- **Step 4 (slicing up to a found position):** I wrote `at_position = 'username'`, which overwrote my position number with the word "username" instead of creating a new `username` variable. Then I put the answer inside the braces, `{alice.johnson}`. Python read that as code and stopped with `NameError: name 'alice' is not defined`.
+  - **Why it was wrong:** the left side of `=` is the name of the new variable, so it should have been `username`, not `at_position`. And `{}` in an f-string holds a variable name, never the answer itself.
+  - **Fix:** `username = email[:at_position]`, then `print(f'Username: {username}')`.
+  - **Rule I took from it:** New result, new variable name on the left. The slice can stop at a variable: `[:at_position]` means "everything before the @", wherever it is.
 
 ## Proof
 
@@ -36,5 +41,7 @@ Step 3 stuck (Nov 30, 2026, 2:48 PM ET): [screenshots/step-03-stuck.png](screens
 Step 3 second attempt, typo (Nov 30, 2026, 2:54 PM ET): [screenshots/step-03-stuck-2.png](screenshots/step-03-stuck-2.png)
 
 Step 3 passing (Nov 30, 2026, 2:55 PM ET): [screenshots/step-03-pass.png](screenshots/step-03-pass.png)
+
+Step 4 stuck (Nov 30, 2026, 4:16 PM ET): [screenshots/step-04-stuck.png](screenshots/step-04-stuck.png)
 
 Step 1 passing (Nov 30, 2026, 11:40 AM ET, system clock visible): [screenshots/step-01-pass.png](screenshots/step-01-pass.png)

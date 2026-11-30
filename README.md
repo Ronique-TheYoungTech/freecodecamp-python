@@ -10,7 +10,7 @@ Where I extended a project past the guided steps, the project README says what I
 |---|---------|------|----------|--------|
 | [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | Complete (all 10 steps) |
 | [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
-| [03](03-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, `.find()` | In progress (step 3) |
+| [03](03-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, `.find()`, slicing | In progress (step 4) |
 
 ## Current progress
 
