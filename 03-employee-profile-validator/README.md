@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 10
+**Status:** In progress, step 10 passed (45% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -88,3 +88,5 @@ Step 9 passing on the first try, with the two spaces restored (Nov 30, 2026, 6:2
 Step 10 stuck (Nov 30, 2026, 6:31 PM ET): [screenshots/step-10-stuck.png](screenshots/step-10-stuck.png)
 
 Step 10 second attempt (Nov 30, 2026, 6:36 PM ET): [screenshots/step-10-stuck-2.png](screenshots/step-10-stuck-2.png)
+
+Step 10 passing (Nov 30, 2026, 6:37 PM ET): [screenshots/step-10-pass.png](screenshots/step-10-pass.png)
