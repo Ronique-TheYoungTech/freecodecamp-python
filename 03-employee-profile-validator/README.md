@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 16
+**Status:** In progress, step 16 passed (73% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -146,3 +146,5 @@ Step 15 second attempt (Nov 30, 2026, 7:21 PM ET): [screenshots/step-15-stuck-2.
 Step 15 passing (Nov 30, 2026, 7:23 PM ET): [screenshots/step-15-pass.png](screenshots/step-15-pass.png)
 
 Step 16 stuck (Nov 30, 2026, 7:29 PM ET): [screenshots/step-16-stuck.png](screenshots/step-16-stuck.png)
+
+Step 16 passing, my first list (Nov 30, 2026, 7:30 PM ET): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)
