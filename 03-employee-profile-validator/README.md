@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 20
+**Status:** In progress, step 20 passed (91% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -178,3 +178,5 @@ Step 20 stuck (Dec 1, 2026, 4:42 PM ET): [screenshots/step-20-stuck.png](screens
 Step 20 second attempt, missing colon (Dec 1, 2026, 4:47 PM ET): [screenshots/step-20-stuck-2.png](screenshots/step-20-stuck-2.png)
 
 Step 20 third attempt, `True True` (Dec 1, 2026, 4:48 PM ET): [screenshots/step-20-stuck-3.png](screenshots/step-20-stuck-3.png)
+
+Step 20 passing (Dec 1, 2026, 4:49 PM ET): [screenshots/step-20-pass.png](screenshots/step-20-pass.png)
