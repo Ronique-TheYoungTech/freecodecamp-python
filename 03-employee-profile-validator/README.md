@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 17 passed (77% complete)
+**Status:** In progress, at step 18
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -20,6 +20,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.replace(old, new)`: swaps every match of one substring for another
 - `.split(separator)`: breaks a string into a list of pieces at each separator
 - `.join(list)`: the opposite of `.split()`, gluing a list back into one string with a separator
+- `.startswith(prefix)`: `True` if a string begins with the prefix, otherwise `False`
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -79,6 +80,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** the target is `Address parts: ['123 Main Street', 'Springfield', 'IL']`. Python prints a list's own brackets and quotes for me, so I don't add any.
   - **Fix:** `print(f'Address parts: {address_parts}')`
   - **Rule I took from it:** A list prints with its own `[ ]` and quotes. Match the label character for character, colon included.
+- **Step 18 (`.startswith()`):** I mixed up the variable name and the method name: `employee_code.starts_with_emp('EMP')`. Python stopped with `AttributeError: 'str' object has no attribute 'starts_with_emp'`, my fourth error type.
+  - **Why it was wrong:** `starts_with_emp` is the variable I'm supposed to create; `.startswith()` is the built-in method. A string only has the methods Python gives it, so it has no `starts_with_emp`.
+  - **Fix:** `starts_with_emp = employee_code.startswith('EMP')`
+  - **Rule I took from it:** Variable names (mine) go on the left of `=`; method names (Python's) come after the dot. An `AttributeError` means I called a method that doesn't exist, usually a typo or the wrong name.
 
 ## Proof
 
@@ -151,3 +156,5 @@ Step 16 stuck (Nov 30, 2026, 7:29 PM ET): [screenshots/step-16-stuck.png](screen
 Step 16 passing, my first list (Nov 30, 2026, 7:30 PM ET): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)
 
 Step 17 passing on the first try, `.join()` (Nov 30, 2026, 7:32 PM ET): [screenshots/step-17-pass.png](screenshots/step-17-pass.png)
+
+Step 18 stuck (Nov 30, 2026, 7:35 PM ET): [screenshots/step-18-stuck.png](screenshots/step-18-stuck.png)
