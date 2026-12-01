@@ -1,8 +1,8 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 22 (final step)
-**Started:** Nov 30, 2026
+**Status:** Complete (Dec 1, 2026), all 22 steps
+**Started:** Nov 30, 2026 · **Finished:** Dec 1, 2026
 
 ## What it does
 
@@ -197,3 +197,5 @@ Step 21 second attempt (Dec 1, 2026, 5:03 PM ET): [screenshots/step-21-stuck-2.p
 Step 21 passing (Dec 1, 2026, 5:06 PM ET): [screenshots/step-21-pass.png](screenshots/step-21-pass.png). The `dash_count` print line is cut off in the screenshot; the output shows `2`, so I recorded it as `print(dash_count)`, matching the `dot_count` line above it.
 
 Step 22 stuck (Dec 1, 2026, 5:32 PM ET): [screenshots/step-22-stuck.png](screenshots/step-22-stuck.png)
+
+Workshop complete, 100% (Dec 1, 2026, 5:33 PM ET): [screenshots/step-22-complete.png](screenshots/step-22-complete.png)
