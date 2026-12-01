@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 21 passed (95% complete)
+**Status:** In progress, at step 22 (final step)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -98,6 +98,9 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Second attempt:** I moved the counting into the print, `print(clean_email.count('.'))`, which showed the right numbers (2 and 2). But `dot_count` and `dash_count` still held the quoted text, so the variables the step asked for never got the counts.
   - **Fix:** `dot_count = clean_email.count('.')` and `dash_count = employee_code.count('-')`.
   - **Rule I took from it:** A variable name in quotes stops being the variable and becomes plain text. When a result looks impossible (0 dots in an email), check what the code is actually working on.
+- **Step 22 (final labeled prints):** I moved the two count lines together and printed `Dots in email: {dot_count}` correctly, but left the second print bare as `print(dash_count)`, so it showed `2` instead of `Dashes in code: 2`.
+  - **Fix:** `print(f'Dashes in code: {dash_count}')`
+  - **Rule I took from it:** Every line of expected output gets its own label. Finish all of them before checking.
 
 ## Proof
 
@@ -192,3 +195,5 @@ Step 21 stuck (Dec 1, 2026, 4:58 PM ET): [screenshots/step-21-stuck.png](screens
 Step 21 second attempt (Dec 1, 2026, 5:03 PM ET): [screenshots/step-21-stuck-2.png](screenshots/step-21-stuck-2.png)
 
 Step 21 passing (Dec 1, 2026, 5:06 PM ET): [screenshots/step-21-pass.png](screenshots/step-21-pass.png). The `dash_count` print line is cut off in the screenshot; the output shows `2`, so I recorded it as `print(dash_count)`, matching the `dot_count` line above it.
+
+Step 22 stuck (Dec 1, 2026, 5:32 PM ET): [screenshots/step-22-stuck.png](screenshots/step-22-stuck.png)
