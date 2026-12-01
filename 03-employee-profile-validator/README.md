@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 15 passed (68% complete)
+**Status:** In progress, at step 16
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -18,6 +18,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.lower()`: makes every letter lowercase
 - `.upper()`: makes every letter uppercase
 - `.replace(old, new)`: swaps every match of one substring for another
+- `.split(separator)`: breaks a string into a list of pieces at each separator
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -73,6 +74,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Second attempt:** both variables printed, but with the labels `Phone:` and `Cleaned phone:`, which were Claude's guess when the instructions were cut off in my screenshot. The step's actual labels are `Phone with dashes:` and `Phone without dashes:`.
   - **Fix:** `print(f'Phone with dashes: {phone}')` and `print(f'Phone without dashes: {phone_clean}')`.
   - **Rule I took from it:** Example code shows the shape, not my names. Use the names the instructions ask me to create.
+- **Step 16 (`.split()`):** `full_address` and `address_parts = full_address.split(', ')` were right, but my print came out as `Address parts '[...]'`: no colon after the label, and extra single quotes wrapped around the list.
+  - **Why it was wrong:** the target is `Address parts: ['123 Main Street', 'Springfield', 'IL']`. Python prints a list's own brackets and quotes for me, so I don't add any.
+  - **Fix:** `print(f'Address parts: {address_parts}')`
+  - **Rule I took from it:** A list prints with its own `[ ]` and quotes. Match the label character for character, colon included.
 
 ## Proof
 
@@ -139,3 +144,5 @@ Step 15 stuck (Nov 30, 2026, 7:18 PM ET): [screenshots/step-15-stuck.png](screen
 Step 15 second attempt (Nov 30, 2026, 7:21 PM ET): [screenshots/step-15-stuck-2.png](screenshots/step-15-stuck-2.png)
 
 Step 15 passing (Nov 30, 2026, 7:23 PM ET): [screenshots/step-15-pass.png](screenshots/step-15-pass.png)
+
+Step 16 stuck (Nov 30, 2026, 7:29 PM ET): [screenshots/step-16-stuck.png](screenshots/step-16-stuck.png)
