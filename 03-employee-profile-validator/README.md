@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 12 passed (55% complete)
+**Status:** In progress, at step 13
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -59,6 +59,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** the badge should be produced from `clean_name`, not typed in. The new variable goes on the left of `=`, and the method is called on the existing one on the right. This step's output format has no quotes.
   - **Fix:** `name_badge = clean_name.upper()`, then `print(f'Name badge: {name_badge}')`.
   - **Rule I took from it:** New variable on the left, existing variable plus method on the right. Check each step's output format fresh; it isn't always the same as the last one.
+- **Step 13 (reusing `.find()` and slicing on `clean_email`):** at first I didn't understand the step at all. Once I saw it was steps 3 and 4 again with three names swapped (`email` to `clean_email`, `at_position` to `at_pos`, `username` to `email_user`), I wrote the slice and both prints correctly. But I left `.find` out: `at_pos = clean_email('@')`. Python stopped with `TypeError: 'str' object is not callable`.
+  - **Why it was wrong:** `clean_email('@')` tries to call the string itself like a function. Strings can't be called; only methods on them can, with a dot.
+  - **Fix:** `at_pos = clean_email.find('@')`
+  - **Rule I took from it:** A method is always `variable.method(...)`. Parentheses straight after a variable name mean I forgot the dot and the method name.
 
 ## Proof
 
@@ -111,3 +115,5 @@ Step 11 passing, halfway through the workshop (Nov 30, 2026, 6:51 PM ET): [scree
 Step 12 stuck (Nov 30, 2026, 6:55 PM ET): [screenshots/step-12-stuck.png](screenshots/step-12-stuck.png)
 
 Step 12 passing (Nov 30, 2026, 6:58 PM ET): [screenshots/step-12-pass.png](screenshots/step-12-pass.png)
+
+Step 13 stuck (Nov 30, 2026, 7:08 PM ET): [screenshots/step-13-stuck.png](screenshots/step-13-stuck.png)
