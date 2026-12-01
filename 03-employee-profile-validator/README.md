@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 18
+**Status:** In progress, at step 20
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -21,6 +21,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.split(separator)`: breaks a string into a list of pieces at each separator
 - `.join(list)`: the opposite of `.split()`, gluing a list back into one string with a separator
 - `.startswith(prefix)`: `True` if a string begins with the prefix, otherwise `False`
+- `.endswith(suffix)`: `True` if a string ends with the suffix, otherwise `False`
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -84,6 +85,11 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** `starts_with_emp` is the variable I'm supposed to create; `.startswith()` is the built-in method. A string only has the methods Python gives it, so it has no `starts_with_emp`.
   - **Fix:** `starts_with_emp = employee_code.startswith('EMP')`
   - **Rule I took from it:** Variable names (mine) go on the left of `=`; method names (Python's) come after the dot. An `AttributeError` means I called a method that doesn't exist, usually a typo or the wrong name.
+- **Step 19 (`.endswith()`):** my first check didn't pass while I was still correcting the `.endswith` line; it passed a minute later with `ends_with_com = clean_email.endswith('.com')`.
+- **Step 20 (printing four results):** I printed `Code: {employee_code}` correctly, then wrote `print(f'Starts with EMP: '{True}'')`, with the answer typed in the braces and extra single quotes inside a single-quoted f-string. Python stopped with `SyntaxError: invalid syntax`.
+  - **Why it was wrong:** the inner `'` marks ended the f-string early, so Python couldn't read the line. And `{True}` is the answer, not the variable `starts_with_emp`. The expected output has no quotes at all.
+  - **Fix:** four plain f-strings, one per variable: `Code: {employee_code}`, `Starts with EMP: {starts_with_emp}`, `Clean email: {clean_email}`, `Ends with .com: {ends_with_com}`.
+  - **Rule I took from it:** Same as steps 5 and 10. Inside `{}` goes the variable name, and I only add quotes when the expected output shows them.
 
 ## Proof
 
@@ -158,3 +164,11 @@ Step 16 passing, my first list (Nov 30, 2026, 7:30 PM ET): [screenshots/step-16-
 Step 17 passing on the first try, `.join()` (Nov 30, 2026, 7:32 PM ET): [screenshots/step-17-pass.png](screenshots/step-17-pass.png)
 
 Step 18 stuck (Nov 30, 2026, 7:35 PM ET): [screenshots/step-18-stuck.png](screenshots/step-18-stuck.png)
+
+Step 18 passing (Dec 1, 2026, 4:20 PM ET): [screenshots/step-18-pass.png](screenshots/step-18-pass.png)
+
+Step 19 first check (Dec 1, 2026, 4:22 PM ET): [screenshots/step-19-stuck.png](screenshots/step-19-stuck.png)
+
+Step 19 passing (Dec 1, 2026, 4:23 PM ET): [screenshots/step-19-pass.png](screenshots/step-19-pass.png)
+
+Step 20 stuck (Dec 1, 2026, 4:42 PM ET): [screenshots/step-20-stuck.png](screenshots/step-20-stuck.png)
