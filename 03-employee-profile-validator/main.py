@@ -32,6 +32,5 @@ email_user = clean_email[:at_pos]
 print(f'Email: {clean_email}')
 print(f'Username: {email_user}')
 
-email_user = 'Sarah Davis'  # hardcoded; still needs deleting (see README, step 14)
 display_name = email_user.replace('.', ' ').title()
 print(f'Display name: {display_name}')

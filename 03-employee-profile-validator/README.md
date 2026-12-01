@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 14 passed (64% complete)
+**Status:** In progress, at step 15
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -68,6 +68,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** `email_user` already held `sarah.davis` from step 13. Retyping it as `'Sarah Davis'` meant `.replace()` had no dot to replace, so the output came from what I typed, not from the method.
   - **Fix:** delete the `email_user = 'Sarah Davis'` line, keep the chain, then `print(f'Display name: {display_name}')`.
   - **Rule I took from it:** Never reassign a variable to the answer I expect. Let the method produce it.
+- **Step 15 (`.replace()` to remove characters):** `phone_clean = phone.replace('-', '')` was right, but I printed `clean`, the variable name from the example, not my own. Python stopped with `NameError: name 'clean' is not defined`.
+  - **Why it was wrong:** the example's names (`clean`, `phone`) aren't my variables unless I create them. My variable is `phone_clean`.
+  - **Fix:** print my own variables, `phone` and `phone_clean`, in the format the step shows.
+  - **Rule I took from it:** Example code shows the shape, not my names. Use the names the instructions ask me to create.
 
 ## Proof
 
@@ -127,4 +131,6 @@ Step 13 passing (Nov 30, 2026, 7:10 PM ET): [screenshots/step-13-pass.png](scree
 
 Step 14 stuck (Nov 30, 2026, 7:15 PM ET): [screenshots/step-14-stuck.png](screenshots/step-14-stuck.png)
 
-Step 14 passing (Nov 30, 2026, 7:16 PM ET): [screenshots/step-14-pass.png](screenshots/step-14-pass.png). I added the label, but the hardcoded `email_user = 'Sarah Davis'` line is still there. The checker accepted it because the output matches, but the output comes from my typing, not from `.replace()`. That line still needs deleting.
+Step 14 passing (Nov 30, 2026, 7:16 PM ET): [screenshots/step-14-pass.png](screenshots/step-14-pass.png). I added the label, but the hardcoded `email_user = 'Sarah Davis'` line is still there. The checker accepted it because the output matches, but the output comes from my typing, not from `.replace()`. I deleted that line before step 15, so the display name now comes from `.replace()`.
+
+Step 15 stuck (Nov 30, 2026, 7:18 PM ET): [screenshots/step-15-stuck.png](screenshots/step-15-stuck.png)
