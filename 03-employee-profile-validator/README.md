@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 20 passed (91% complete)
+**Status:** In progress, at step 21
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -22,6 +22,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.join(list)`: the opposite of `.split()`, gluing a list back into one string with a separator
 - `.startswith(prefix)`: `True` if a string begins with the prefix, otherwise `False`
 - `.endswith(suffix)`: `True` if a string ends with the suffix, otherwise `False`
+- `.count(substring)`: how many times a substring appears
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -92,6 +93,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Third attempt:** added the colon, but also typed the word `True` into the label: `Ends with .com: True {ends_with_com}`. The output came out as `Ends with .com: True True`, one True typed by me and one from the variable.
   - **Fix:** four plain f-strings, one per variable: `Code: {employee_code}`, `Starts with EMP: {starts_with_emp}`, `Clean email: {clean_email}`, `Ends with .com: {ends_with_com}`.
   - **Rule I took from it:** Same as steps 5 and 10. Inside `{}` goes the variable name, and I only add quotes when the expected output shows them.
+- **Step 21 (`.count()`):** I wrote `dot_count = 'clean_email'` and `dash_count = 'employee_code'`, putting the variable names in quotes, then called `.count()` on those. Both printed `0`.
+  - **Why it was wrong:** in quotes, `'clean_email'` is just the 11 letters c-l-e-a-n-_-e-m-a-i-l, which contain no dots. The output of `0` proved it was counting the wrong thing. This is the step 11 mistake from the Profile Generator in reverse.
+  - **Fix:** `dot_count = clean_email.count('.')` and `dash_count = employee_code.count('-')`.
+  - **Rule I took from it:** A variable name in quotes stops being the variable and becomes plain text. When a result looks impossible (0 dots in an email), check what the code is actually working on.
 
 ## Proof
 
@@ -180,3 +185,5 @@ Step 20 second attempt, missing colon (Dec 1, 2026, 4:47 PM ET): [screenshots/st
 Step 20 third attempt, `True True` (Dec 1, 2026, 4:48 PM ET): [screenshots/step-20-stuck-3.png](screenshots/step-20-stuck-3.png)
 
 Step 20 passing (Dec 1, 2026, 4:49 PM ET): [screenshots/step-20-pass.png](screenshots/step-20-pass.png)
+
+Step 21 stuck (Dec 1, 2026, 4:58 PM ET): [screenshots/step-21-stuck.png](screenshots/step-21-stuck.png)
