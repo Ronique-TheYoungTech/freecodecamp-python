@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 16 passed (73% complete)
+**Status:** In progress, step 17 passed (77% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -19,6 +19,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.upper()`: makes every letter uppercase
 - `.replace(old, new)`: swaps every match of one substring for another
 - `.split(separator)`: breaks a string into a list of pieces at each separator
+- `.join(list)`: the opposite of `.split()`, gluing a list back into one string with a separator
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -148,3 +149,5 @@ Step 15 passing (Nov 30, 2026, 7:23 PM ET): [screenshots/step-15-pass.png](scree
 Step 16 stuck (Nov 30, 2026, 7:29 PM ET): [screenshots/step-16-stuck.png](screenshots/step-16-stuck.png)
 
 Step 16 passing, my first list (Nov 30, 2026, 7:30 PM ET): [screenshots/step-16-pass.png](screenshots/step-16-pass.png)
+
+Step 17 passing on the first try, `.join()` (Nov 30, 2026, 7:32 PM ET): [screenshots/step-17-pass.png](screenshots/step-17-pass.png)
