@@ -34,3 +34,8 @@ print(f'Username: {email_user}')
 
 display_name = email_user.replace('.', ' ').title()
 print(f'Display name: {display_name}')
+
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
