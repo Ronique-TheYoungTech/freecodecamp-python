@@ -89,6 +89,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - **Step 20 (printing four results):** I printed `Code: {employee_code}` correctly, then wrote `print(f'Starts with EMP: '{True}'')`, with the answer typed in the braces and extra single quotes inside a single-quoted f-string. Python stopped with `SyntaxError: invalid syntax`.
   - **Why it was wrong:** the inner `'` marks ended the f-string early, so Python couldn't read the line. And `{True}` is the answer, not the variable `starts_with_emp`. The expected output has no quotes at all.
   - **Second attempt:** all four prints used the right variables, but the last label was missing its colon: `Ends with .com {ends_with_com}` instead of `Ends with .com: {ends_with_com}`.
+  - **Third attempt:** added the colon, but also typed the word `True` into the label: `Ends with .com: True {ends_with_com}`. The output came out as `Ends with .com: True True`, one True typed by me and one from the variable.
   - **Fix:** four plain f-strings, one per variable: `Code: {employee_code}`, `Starts with EMP: {starts_with_emp}`, `Clean email: {clean_email}`, `Ends with .com: {ends_with_com}`.
   - **Rule I took from it:** Same as steps 5 and 10. Inside `{}` goes the variable name, and I only add quotes when the expected output shows them.
 
@@ -175,3 +176,5 @@ Step 19 passing (Dec 1, 2026, 4:23 PM ET): [screenshots/step-19-pass.png](screen
 Step 20 stuck (Dec 1, 2026, 4:42 PM ET): [screenshots/step-20-stuck.png](screenshots/step-20-stuck.png)
 
 Step 20 second attempt, missing colon (Dec 1, 2026, 4:47 PM ET): [screenshots/step-20-stuck-2.png](screenshots/step-20-stuck-2.png)
+
+Step 20 third attempt, `True True` (Dec 1, 2026, 4:48 PM ET): [screenshots/step-20-stuck-3.png](screenshots/step-20-stuck-3.png)
