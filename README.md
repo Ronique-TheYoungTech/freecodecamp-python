@@ -14,9 +14,14 @@ Where I extended a project past the guided steps, the project README says what I
 
 ## Current progress
 
-As of Nov 29, 2026, 4:58 PM ET: **46 of 590** Python certification steps, **45 of 146** in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, and Build an Employee Profile Generator.
+As of Dec 1, 2026, 5:33 PM ET: **68 of 590** Python certification steps, **67 of 146** in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, Build an Employee Profile Generator, and Build an Employee Profile Validator.
 
-Screenshots from my freeCodeCamp dashboard, system clock visible: [overall progress](progress/2026-11-29-progress.png), [both workshops' completed steps](progress/2026-11-29-workshop-steps.png)
+Progress snapshots from my freeCodeCamp dashboard, system clock visible:
+
+| Date | Steps (Python cert) | Python Basics | Screenshots |
+|---|---|---|---|
+| Dec 1, 2026 | 68 of 590 | 67 of 146 | [progress](progress/2026-12-01-progress.png) |
+| Nov 29, 2026 | 46 of 590 | 45 of 146 | [progress](progress/2026-11-29-progress.png), [workshop steps](progress/2026-11-29-workshop-steps.png) |
 
 ## How this repo is maintained
 
