@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, step 13 passed (59% complete)
+**Status:** In progress, at step 14
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -17,6 +17,7 @@ Works with an employee's email address to practice Python's built-in string meth
 - `.title()`: capitalizes the first letter of each word
 - `.lower()`: makes every letter lowercase
 - `.upper()`: makes every letter uppercase
+- `.replace(old, new)`: swaps every match of one substring for another
 - `.strip()` and method chaining: `messy_name.strip().title()`, where each method works on the result of the one before
 
 ## What tripped me up
@@ -63,6 +64,10 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Why it was wrong:** `clean_email('@')` tries to call the string itself like a function. Strings can't be called; only methods on them can, with a dot.
   - **Fix:** `at_pos = clean_email.find('@')`
   - **Rule I took from it:** A method is always `variable.method(...)`. Parentheses straight after a variable name mean I forgot the dot and the method name.
+- **Step 14 (`.replace()`):** my chain was right, `display_name = email_user.replace('.', ' ').title()`, but the line above it overwrote `email_user` with the hand-typed answer `'Sarah Davis'`, and I printed `display_name` bare instead of as `Display name: Sarah Davis`.
+  - **Why it was wrong:** `email_user` already held `sarah.davis` from step 13. Retyping it as `'Sarah Davis'` meant `.replace()` had no dot to replace, so the output came from what I typed, not from the method.
+  - **Fix:** delete the `email_user = 'Sarah Davis'` line, keep the chain, then `print(f'Display name: {display_name}')`.
+  - **Rule I took from it:** Never reassign a variable to the answer I expect. Let the method produce it.
 
 ## Proof
 
@@ -119,3 +124,5 @@ Step 12 passing (Nov 30, 2026, 6:58 PM ET): [screenshots/step-12-pass.png](scree
 Step 13 stuck (Nov 30, 2026, 7:08 PM ET): [screenshots/step-13-stuck.png](screenshots/step-13-stuck.png)
 
 Step 13 passing (Nov 30, 2026, 7:10 PM ET): [screenshots/step-13-pass.png](screenshots/step-13-pass.png)
+
+Step 14 stuck (Nov 30, 2026, 7:15 PM ET): [screenshots/step-14-stuck.png](screenshots/step-14-stuck.png)
