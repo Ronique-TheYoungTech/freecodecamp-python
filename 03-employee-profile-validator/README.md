@@ -1,7 +1,7 @@
 # 03 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
-**Status:** In progress, at step 21
+**Status:** In progress, step 21 passed (95% complete)
 **Started:** Nov 30, 2026
 
 ## What it does
@@ -190,3 +190,5 @@ Step 20 passing (Dec 1, 2026, 4:49 PM ET): [screenshots/step-20-pass.png](screen
 Step 21 stuck (Dec 1, 2026, 4:58 PM ET): [screenshots/step-21-stuck.png](screenshots/step-21-stuck.png)
 
 Step 21 second attempt (Dec 1, 2026, 5:03 PM ET): [screenshots/step-21-stuck-2.png](screenshots/step-21-stuck-2.png)
+
+Step 21 passing (Dec 1, 2026, 5:06 PM ET): [screenshots/step-21-pass.png](screenshots/step-21-pass.png). The `dash_count` print line is cut off in the screenshot; the output shows `2`, so I recorded it as `print(dash_count)`, matching the `dot_count` line above it.
