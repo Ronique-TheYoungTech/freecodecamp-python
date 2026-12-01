@@ -95,6 +95,7 @@ Works with an employee's email address to practice Python's built-in string meth
   - **Rule I took from it:** Same as steps 5 and 10. Inside `{}` goes the variable name, and I only add quotes when the expected output shows them.
 - **Step 21 (`.count()`):** I wrote `dot_count = 'clean_email'` and `dash_count = 'employee_code'`, putting the variable names in quotes, then called `.count()` on those. Both printed `0`.
   - **Why it was wrong:** in quotes, `'clean_email'` is just the 11 letters c-l-e-a-n-_-e-m-a-i-l, which contain no dots. The output of `0` proved it was counting the wrong thing. Same mistake as step 11 of the Profile Generator, where I put `employee_info` in quotes.
+  - **Second attempt:** I moved the counting into the print, `print(clean_email.count('.'))`, which showed the right numbers (2 and 2). But `dot_count` and `dash_count` still held the quoted text, so the variables the step asked for never got the counts.
   - **Fix:** `dot_count = clean_email.count('.')` and `dash_count = employee_code.count('-')`.
   - **Rule I took from it:** A variable name in quotes stops being the variable and becomes plain text. When a result looks impossible (0 dots in an email), check what the code is actually working on.
 
@@ -187,3 +188,5 @@ Step 20 third attempt, `True True` (Dec 1, 2026, 4:48 PM ET): [screenshots/step-
 Step 20 passing (Dec 1, 2026, 4:49 PM ET): [screenshots/step-20-pass.png](screenshots/step-20-pass.png)
 
 Step 21 stuck (Dec 1, 2026, 4:58 PM ET): [screenshots/step-21-stuck.png](screenshots/step-21-stuck.png)
+
+Step 21 second attempt (Dec 1, 2026, 5:03 PM ET): [screenshots/step-21-stuck-2.png](screenshots/step-21-stuck-2.png)
