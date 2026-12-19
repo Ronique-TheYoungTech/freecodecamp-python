@@ -11,15 +11,17 @@ Where I extended a project past the guided steps, the project README says what I
 | [01](01-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | Complete (all 10 steps) |
 | [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
 | [03](03-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, `.find()`, slicing, `in`, `.title()`, `.strip()`, `.lower()`, `.upper()`, `.replace()`, `.split()`, `.join()`, `.startswith()`, `.endswith()`, `.count()`, chaining | Complete |
+| [04](04-bill-splitter/) | Build a Bill Splitter | Workshop | Numbers and mathematical operations | Complete (all 10 steps) |
 
 ## Current progress
 
-As of Dec 1, 2026, 5:33 PM ET: **68 of 590** Python certification steps, **67 of 146** in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, Build an Employee Profile Generator, and Build an Employee Profile Validator.
+As of Dec 19, 2026: **81 of 149** steps in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, Build an Employee Profile Generator, Build an Employee Profile Validator, Numbers and Mathematical Operations, and Build a Bill Splitter.
 
-Progress snapshots from my freeCodeCamp dashboard, system clock visible:
+Progress snapshots from my freeCodeCamp dashboard (system clock visible in the Nov 29 and Dec 1 shots):
 
 | Date | Steps (Python cert) | Python Basics | Screenshots |
 |---|---|---|---|
+| Dec 19, 2026 | not shown in this shot | 81 of 149 | [Bill Splitter complete](04-bill-splitter/screenshots/all-steps-complete.png) |
 | Dec 1, 2026 | 68 of 590 | 67 of 146 | [progress](progress/2026-12-01-progress.png) |
 | Nov 29, 2026 | 46 of 590 | 45 of 146 | [progress](progress/2026-11-29-progress.png), [workshop steps](progress/2026-11-29-workshop-steps.png) |
 
