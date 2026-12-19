@@ -12,10 +12,11 @@ Where I extended a project past the guided steps, the project README says what I
 | [02](02-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
 | [03](03-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, `.find()`, slicing, `in`, `.title()`, `.strip()`, `.lower()`, `.upper()`, `.replace()`, `.split()`, `.join()`, `.startswith()`, `.endswith()`, `.count()`, chaining | Complete |
 | [04](04-bill-splitter/) | Build a Bill Splitter | Workshop | `float`, `+=`, `*`, `/`, `:.2f` formatting, `round()` | Complete (all 10 steps) |
+| [05](05-movie-ticket-booking-calculator/) | Build a Movie Ticket Booking Calculator | Workshop | Booleans and conditionals | In progress (0 of 21 steps) |
 
 ## Current progress
 
-As of Dec 19, 2026: **81 of 149** steps in Python Basics. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, Build an Employee Profile Generator, Build an Employee Profile Validator, Numbers and Mathematical Operations, and Build a Bill Splitter.
+As of Dec 19, 2026: **81 of 149** steps in Python Basics at 2:00 PM ET, before I finished Booleans and Conditionals. Completed so far: Introduction to Python, Understanding Variables and Data Types, Build a Report Card Printer, Introduction to Strings, Build an Employee Profile Generator, Build an Employee Profile Validator, Numbers and Mathematical Operations, Build a Bill Splitter, and Booleans and Conditionals.
 
 Progress snapshots from my freeCodeCamp dashboard (system clock visible in the Nov 29 and Dec 1 shots):
 
