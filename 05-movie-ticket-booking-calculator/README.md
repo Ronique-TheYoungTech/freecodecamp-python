@@ -1,7 +1,7 @@
 # 05 — Build a Movie Ticket Booking Calculator
 
 **Type:** Workshop (guided)
-**Status:** In progress, 1 of 21 steps
+**Status:** In progress, 2 of 21 steps
 **Started:** Dec 19, 2026
 
 ## Starting point
@@ -15,3 +15,4 @@ Before step 1, Dec 19, 2026, 3:40 PM ET. All 21 steps are unmarked, and the Bool
 | Step | What I did | Screenshot |
 |---|---|---|
 | 1 | Created `base_price` and `age`, and printed both to check them | [pass](screenshots/step-01-pass.png) |
+| 2 | Stored `seat_type` and `show_time` as strings, and printed both to check them | [pass](screenshots/step-02-pass.png) |
