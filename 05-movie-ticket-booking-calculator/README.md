@@ -21,4 +21,5 @@ Before step 1, Dec 19, 2026, 3:40 PM ET. All 21 steps are unmarked, and the Bool
 
 - **Step 3 (first `if` statement):** the condition `if age > 17:` was right, but Python stopped with `IndentationError: expected an indented block after 'if' statement on line 6`. [Screenshot](screenshots/step-03-stuck.png)
   - **Second attempt (3:20 PM):** same code, same error. freeCodeCamp's hint suggested adding `pass`, which would have hidden the problem instead of fixing it. [Screenshot](screenshots/step-03-stuck-2.png)
+  - **Third attempt (6:37 PM, on my phone):** I rewrote it as `if age = 17:` with `print(age > 17)` under it, still not indented. That swapped the jobs of the two lines: the comparison moved into the `print`, the `if` got `=` (which stores a value) instead of `>` (which compares), and the message disappeared. [Code](screenshots/step-03-stuck-3-code.png), [tests](screenshots/step-03-stuck-3-tests.png), [instructions](screenshots/step-03-stuck-3-instructions.png)
   - **Status:** working on it.
