@@ -1,7 +1,7 @@
 base_price = 15
 age = 21
-
 seat_type = 'Gold'
-print(seat_type)
 show_time = 'Evening'
-print(show_time)
+
+if age > 17:
+    print('User is eligible to book a ticket')
