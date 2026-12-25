@@ -8,8 +8,8 @@ person_legs = '_/ \_'
 frame = '||'
 
 cat_top = '(\'.\')__/'
-cat_bottom = '//\\'
-print(cat_bottom)
+cat_bottom = '    //\\\\'
+
 
 print(frame + '=============' + frame)
 print(frame, person_face, person_face, frame)
@@ -18,3 +18,4 @@ print(frame, person_legs, person_legs, frame)
 print(frame + '=============' + frame)
 
 print(cat_top)
+print(cat_bottom)
