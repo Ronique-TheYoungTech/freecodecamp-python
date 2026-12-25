@@ -62,4 +62,6 @@ Displays a photo gallery in the terminal using Python.
   - **Fix:** 10 equals signs in both of the cat's borders. Passed Dec 25, 5:02 PM ET.
 - **Step 27 (labeling comments):** I wrote `# People photo` and `# Cat photo` correctly, but put them above the variables, on lines 4 and 11. The step asks for them above the `print()` calls that show each picture. The checker showed 0 of 2 tests passing. [Screenshot, Dec 25, 5:06 PM ET](screenshots/step-27-stuck.png)
   - **Second attempt:** both comments are now directly above the right `print()` calls and look the same as the ones the test asks for, but it shows 0 of 2 passing. Steps 14 and 25 did the same thing. [Screenshot, Dec 25, 5:08 PM ET](screenshots/step-27-stuck-2.png)
-  - **Status:** not passed yet.
+  - **Third attempt:** same comments in the same places after the code was cleaned up, still 0 of 2 in the phone app. [Screenshot, Dec 25, 5:15 PM ET](screenshots/step-27-stuck-3.png)
+  - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
+  - **Status:** not passed on my account yet.
