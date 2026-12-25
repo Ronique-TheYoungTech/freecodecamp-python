@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, steps 1–5 passed
+**Status:** In progress, steps 1–6 passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -20,6 +20,7 @@ Displays a photo gallery in the terminal using Python.
 | 3 | Added the face `'(^_^)'` as a new string for the first picture. It isn't printed yet, so the terminal still shows only the welcome message. The leftover string from step 1 is gone. | [pass, Dec 24, 8:03 PM ET](screenshots/step-03-pass.png) |
 | 4 | Stored the face in my first variable of this workshop, `person_face`. I typed it on a new line and left the step 3 string on line 3, where it does nothing. | [pass, Dec 24, 8:09 PM ET](screenshots/step-04-pass.png) |
 | 5 | Printed the variable with `print(person_face)`, so the face now shows in the terminal. | [pass, Dec 24, 8:09 PM ET](screenshots/step-05-pass.png) |
+| 6 | Created a second variable, `person_arms`, and printed it to check it. The line that prints the arms is hidden behind the pass message in my screenshot, so it isn't in `main.py` yet. | [pass, Dec 24, 8:24 PM ET](screenshots/step-06-pass.png) |
 
 ## What tripped me up
 
