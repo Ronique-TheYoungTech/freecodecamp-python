@@ -52,4 +52,5 @@ Displays a photo gallery in the terminal using Python.
   - **Help:** I asked Claude for the code, and it showed me the line.
   - **Fix:** `cat_bottom = '    //\\\\'`. Passed Dec 25, 9:33 AM ET.
 - **Step 25 (framing the cat):** the checker showed 0 of 2 tests passing, although lines 21 and 22 look the same as the two lines it asks for. I had added them as new lines and left the old `print(cat_top)` and `print(cat_bottom)` above them, so the cat would print twice. [Screenshot, Dec 25, 9:42 AM ET](screenshots/step-25-stuck.png)
+  - **Second attempt:** I removed the two old lines, so the cat prints once. The code runs and both lines still look the same as the ones the test asks for, but it shows 0 of 2 passing. [Screenshot, Dec 25, 9:48 AM ET](screenshots/step-25-stuck-2.png)
   - **Status:** not passed yet, cause not confirmed.
