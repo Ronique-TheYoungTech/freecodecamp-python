@@ -51,3 +51,5 @@ Displays a photo gallery in the terminal using Python.
 - **Step 24 (`cat_bottom`):** I wrote `' //\\\'`, with one space and three backslashes. The test wants four spaces and four backslashes. Backslashes work in pairs here, so my third one had no partner and escaped the closing quote instead, which means the string never ended. [Screenshot, Dec 25, 9:22 AM ET](screenshots/step-24-stuck.png)
   - **Help:** I asked Claude for the code, and it showed me the line.
   - **Fix:** `cat_bottom = '    //\\\\'`. Passed Dec 25, 9:33 AM ET.
+- **Step 25 (framing the cat):** the checker showed 0 of 2 tests passing, although lines 21 and 22 look the same as the two lines it asks for. I had added them as new lines and left the old `print(cat_top)` and `print(cat_bottom)` above them, so the cat would print twice. [Screenshot, Dec 25, 9:42 AM ET](screenshots/step-25-stuck.png)
+  - **Status:** not passed yet, cause not confirmed.
