@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 12 of 44 steps passed
+**Status:** In progress, 13 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -27,6 +27,7 @@ Displays a photo gallery in the terminal using Python.
 | 10 | Did the same for the arms and legs, so the first picture now shows two people. | [pass, Dec 24, 8:39 PM ET](screenshots/step-10-pass.png) |
 | 11 | Turned the welcome message into a comment by putting `#` in front of it. Python skips that line, so the message no longer prints. | [pass, Dec 24, 8:41 PM ET](screenshots/step-11-pass.png) |
 | 12 | Removed the `#`, so the welcome message prints again. | [pass, Dec 24, 8:42 PM ET](screenshots/step-12-pass.png) |
+| 13 | Added a comment on line 1 that says what the program does. The editor is scrolled sideways in my screenshot, so the start of the comment is cut off and it isn't in `main.py` yet. | [pass, Dec 24, 8:43 PM ET](screenshots/step-13-pass.png) |
 
 ## What tripped me up
 
