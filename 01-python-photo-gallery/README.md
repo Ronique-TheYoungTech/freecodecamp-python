@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 8 of 44 steps passed
+**Status:** In progress, 9 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -22,7 +22,8 @@ Displays a photo gallery in the terminal using Python.
 | 5 | Printed the variable with `print(person_face)`, so the face now shows in the terminal. | [pass, Dec 24, 8:09 PM ET](screenshots/step-05-pass.png) |
 | 6 | Created a second variable, `person_arms`, and printed it to check it. The line that prints the arms is hidden behind the pass message in my screenshot, so I left it out of `main.py`. | [pass, Dec 24, 8:24 PM ET](screenshots/step-06-pass.png) |
 | 7 | Added a second `print()` call to display `person_arms`. The new line is hidden behind the pass message in this screenshot; `print(person_arms)` is visible in the step 8 one. | [pass, Dec 24, 8:26 PM ET](screenshots/step-07-pass.png) |
-| 8 | Passed all 3 tests, working on my phone. `main.py` holds lines 1–8, the part visible in the screenshot. | [pass, Dec 24, 8:31 PM ET](screenshots/step-08-pass.png) |
+| 8 | Passed all 3 tests, working on my phone. Everything from line 9 down is hidden in the screenshot. `person_legs` and its `print()` first show up in the step 9 code. | [pass, Dec 24, 8:31 PM ET](screenshots/step-08-pass.png) |
+| 9 | Printed two faces side by side by giving `print()` the same variable twice, separated by a comma: `print(person_face, person_face)`. | [pass, Dec 24, 8:35 PM ET](screenshots/step-09-pass.png) |
 
 ## What tripped me up
 
