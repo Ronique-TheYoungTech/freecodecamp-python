@@ -1,2 +1,1 @@
-# 01 — Build a Python Photo Gallery
-# Add the code as you work through the freeCodeCamp workshop.
+'Welcome to my Python Photo Gallery'
