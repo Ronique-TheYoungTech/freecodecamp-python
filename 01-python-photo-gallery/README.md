@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 20 of 44 steps passed
+**Status:** In progress, 21 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -34,7 +34,8 @@ Displays a photo gallery in the terminal using Python.
 | 17 | Joined the frame to a row of 13 equals signs with `+`: `print(frame + '=============')`. Everything below line 9 is hidden in this screenshot. Step 19 replaced this line with the full border. | [pass, Dec 24, 9:53 PM ET](screenshots/step-17-pass.png) |
 | 18 | Line 9 is now an empty `print()`, which prints a blank line. Everything below it is hidden in this screenshot. The [step 19 code](screenshots/step-19-stuck-2.png) no longer has this line, so it isn't in `main.py`. | [pass, Dec 24, 10:05 PM ET](screenshots/step-18-pass.png) |
 | 19 | Closed the frame with matching top and bottom borders, `print(frame + '=============' + frame)`, on my third logged attempt and with help (see below). | [pass, Dec 25, 8:44 AM ET](screenshots/step-19-pass.png) |
-| 20 | Passed both tests. The new code is hidden in this screenshot, so `main.py` still holds the step 19 code. | [pass, Dec 25, 8:48 AM ET](screenshots/step-20-pass.png) |
+| 20 | Passed both tests. The new code is hidden in this screenshot; see step 21. | [pass, Dec 25, 8:48 AM ET](screenshots/step-20-pass.png) |
+| 21 | My code now has a `cat_top` variable for the second picture and a line that prints it (added across steps 20 and 21). The quotes inside the string are written as `\'` so Python doesn't end the string early. | [pass, Dec 25, 8:50 AM ET](screenshots/step-21-pass.png), [full code](screenshots/step-21-code.png) |
 
 ## What tripped me up
 
