@@ -47,3 +47,5 @@ Displays a photo gallery in the terminal using Python.
   - **Help:** I asked Claude how the code should look, and it showed me both border lines.
   - **Second attempt:** both borders are in the right place, but the top one on line 10 has 12 equals signs instead of 13, so only one line matches the test. [Screenshot, Dec 24, 10:18 PM ET](screenshots/step-19-stuck-2.png)
   - **Fix:** 13 equals signs in both borders. Passed Dec 25, 8:44 AM ET.
+- **Step 24 (`cat_bottom`):** I wrote `' //\\\'`, with one space and three backslashes. The test wants four spaces and four backslashes. Backslashes work in pairs here, so my third one had no partner and escaped the closing quote instead, which means the string never ended. [Screenshot, Dec 25, 9:22 AM ET](screenshots/step-24-stuck.png)
+  - **Status:** not passed yet.
