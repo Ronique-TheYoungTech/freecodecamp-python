@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 15 of 44 steps passed
+**Status:** In progress, 16 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -30,6 +30,7 @@ Displays a photo gallery in the terminal using Python.
 | 13 | Added a comment on line 1 that says what the program does. This screenshot cuts off the start of the comment; the [step 14 one](screenshots/step-14-stuck.png) shows it. | [pass, Dec 24, 8:43 PM ET](screenshots/step-13-pass.png) |
 | 14 | Created the `frame` variable, on my second logged attempt (see below). The passing line is hidden in this screenshot; the variable shows up in the step 15 code. | [pass, Dec 24, 9:28 PM ET](screenshots/step-14-pass.png) |
 | 15 | Put the frame on both sides of the faces: `print(frame, person_face, person_face, frame)`. Lines below 9 are hidden in this screenshot, so `main.py` keeps the arms and legs lines from step 14. | [pass, Dec 24, 9:38 PM ET](screenshots/step-15-pass.png) |
+| 16 | Passed both tests. Line 9 is now `print(frame, person_arms, person_arms, frame)`, where the faces line was in step 15. Everything below it is hidden in this screenshot, so `main.py` still holds the step 15 code. | [pass, Dec 24, 9:50 PM ET](screenshots/step-16-pass.png) |
 
 ## What tripped me up
 
