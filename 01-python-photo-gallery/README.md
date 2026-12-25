@@ -60,3 +60,5 @@ Displays a photo gallery in the terminal using Python.
   - **Help:** Claude showed me where the borders go and how to count their width.
   - **Second attempt:** the borders are now around the cat, on lines 21 and 24, but they have 13 equals signs. The test asks for 10. [Screenshot, Dec 25, 5:01 PM ET](screenshots/step-26-stuck-2.png)
   - **Fix:** 10 equals signs in both of the cat's borders. Passed Dec 25, 5:02 PM ET.
+- **Step 27 (labeling comments):** I wrote `# People photo` and `# Cat photo` correctly, but put them above the variables, on lines 4 and 11. The step asks for them above the `print()` calls that show each picture. The checker showed 0 of 2 tests passing. [Screenshot, Dec 25, 5:06 PM ET](screenshots/step-27-stuck.png)
+  - **Status:** not passed yet.
