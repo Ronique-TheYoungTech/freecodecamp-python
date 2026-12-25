@@ -1,4 +1,4 @@
-# 05 — Build a Movie Ticket Booking Calculator
+# 06 — Build a Movie Ticket Booking Calculator
 
 **Type:** Workshop (guided)
 **Status:** In progress, 3 of 21 steps

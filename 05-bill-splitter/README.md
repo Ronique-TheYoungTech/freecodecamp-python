@@ -1,4 +1,4 @@
-# 04 — Build a Bill Splitter
+# 05 — Build a Bill Splitter
 
 **Type:** Workshop (guided)
 **Status:** Complete, all 10 steps (confirmed on my freeCodeCamp account Dec 19, 2026)

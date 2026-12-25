@@ -1,4 +1,4 @@
-# 03 — Build an Employee Profile Validator
+# 04 — Build an Employee Profile Validator
 
 **Type:** Workshop (guided)
 **Status:** Complete (Dec 1, 2026), all 22 steps

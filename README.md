@@ -22,7 +22,7 @@ The first workshop in the curriculum. I started it on Dec 23, 2026, after finish
 
 ### 07 — Build a Travel Weather Planner
 
-This lab uses conditional statements to determine whether commuting is possible based on the weather, the distance to travel, and the availability of a vehicle. The project folder contains the working code, step-by-step notes, screenshots, and debugging history as the lab progresses.
+This lab uses conditional statements to determine whether commuting is possible based on the weather, the distance to travel, and the availability of a vehicle. I've read the instructions; no code is written yet.
 
 ## How this repo is maintained
 

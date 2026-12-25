@@ -1,4 +1,4 @@
-# 01 — Build a Report Card Printer
+# 02 — Build a Report Card Printer
 
 **Type:** Workshop (guided)
 **Status:** Complete, all 10 steps (see the [completed steps screenshot](../progress/2026-11-29-workshop-steps.png)). Step 10 was the final step. My step 10 screenshot was taken before I added its last line, `print(score, type(score))`, so the code below stops one line short of the finished version.

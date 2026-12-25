@@ -1,4 +1,4 @@
-# 02 — Build an Employee Profile Generator
+# 03 — Build an Employee Profile Generator
 
 **Type:** Workshop (guided)
 **Status:** Complete (Nov 29, 2026), all 18 steps

@@ -1,4 +1,4 @@
-# 06 — Build a Travel Weather Planner
+# 07 — Build a Travel Weather Planner
 
 **Type:** Lab (freeCodeCamp)
 **Status:** In progress
@@ -24,7 +24,7 @@ The lab has been opened and the instructions reviewed. The code and step log wil
 
 | Step / user story | What I did | Result / evidence |
 |---|---|---|
-| Not started | Reviewed the lab objective and opened `main.py` | [Initial lab view](screenshots/starting-point.png) |
+| Not started | Reviewed the lab objective and opened `main.py` | Screenshot not uploaded yet |
 
 ## Debugging log
 
