@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 26 of 44 steps passed
+**Status:** In progress, 27 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -41,6 +41,7 @@ Displays a photo gallery in the terminal using Python.
 | 24 | Changed `cat_bottom` to four spaces, `//` and four backslashes, so the legs line up under the cat's body. Passed on my second logged attempt, with help (see below). The cat now prints in one piece. | [pass, Dec 25, 9:33 AM ET](screenshots/step-24-pass.png), [full code](screenshots/step-24-code.png) |
 | 25 | Put the frame on both sides of the cat. Passed after two logged attempts (see below). | No pass screenshot; the [step 26 screen](screenshots/step-26-stuck.png) shows I had moved on by Dec 25, 4:46 PM ET |
 | 26 | Closed the cat's frame with shorter top and bottom borders of 10 equals signs, on my third logged attempt and with help (see below). | [pass and full code, Dec 25, 5:02 PM ET](screenshots/step-26-pass.png) |
+| 27 | Labeled each picture's `print()` calls with a comment, `# People photo` and `# Cat photo`. Passed on my laptop after the phone app kept rejecting it (see below). | [pass, Dec 25, 5:20 PM ET](screenshots/step-27-pass.png), [full code](screenshots/step-27-stuck-3.png) |
 
 ## What tripped me up
 
@@ -64,4 +65,4 @@ Displays a photo gallery in the terminal using Python.
   - **Second attempt:** both comments are now directly above the right `print()` calls and look the same as the ones the test asks for, but it shows 0 of 2 passing. Steps 14 and 25 did the same thing. [Screenshot, Dec 25, 5:08 PM ET](screenshots/step-27-stuck-2.png)
   - **Third attempt:** same comments in the same places after the code was cleaned up, still 0 of 2 in the phone app. [Screenshot, Dec 25, 5:15 PM ET](screenshots/step-27-stuck-3.png)
   - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
-  - **Status:** not passed on my account yet.
+  - **Fix:** I switched to freeCodeCamp's website on my laptop, and it passed Dec 25, 5:20 PM ET.
