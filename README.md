@@ -11,7 +11,7 @@ My work through the [freeCodeCamp](https://www.freecodecamp.org/learn) Python cu
 | [03](03-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
 | [04](04-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, searching, slicing, validation, string transformations | Complete |
 | [05](05-bill-splitter/) | Build a Bill Splitter | Workshop | `float`, `+=`, arithmetic, `:.2f` formatting, `round()` | Complete (all 10 steps) |
-| [06](06-movie-ticket-booking-calculator/) | Build a Movie Ticket Booking Calculator | Workshop | Booleans and conditional statements | Complete |
+| [06](06-movie-ticket-booking-calculator/) | Build a Movie Ticket Booking Calculator | Workshop | Booleans, `if`/`elif`/`else`, `and`/`or`, nested conditions | Complete (all 21 steps) |
 | [07](07-travel-weather-planner/) | Build a Travel Weather Planner | Lab | Conditional statements, Boolean values, weather, travel distance, vehicle availability | In progress |
 
 ## Current projects
