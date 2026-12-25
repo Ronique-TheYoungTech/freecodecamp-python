@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 11 of 44 steps passed
+**Status:** In progress, 12 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -26,6 +26,7 @@ Displays a photo gallery in the terminal using Python.
 | 9 | Printed two faces side by side by giving `print()` the same variable twice, separated by a comma: `print(person_face, person_face)`. | [pass, Dec 24, 8:35 PM ET](screenshots/step-09-pass.png) |
 | 10 | Did the same for the arms and legs, so the first picture now shows two people. | [pass, Dec 24, 8:39 PM ET](screenshots/step-10-pass.png) |
 | 11 | Turned the welcome message into a comment by putting `#` in front of it. Python skips that line, so the message no longer prints. | [pass, Dec 24, 8:41 PM ET](screenshots/step-11-pass.png) |
+| 12 | Removed the `#`, so the welcome message prints again. | [pass, Dec 24, 8:42 PM ET](screenshots/step-12-pass.png) |
 
 ## What tripped me up
 
