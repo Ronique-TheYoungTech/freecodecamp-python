@@ -36,7 +36,7 @@ Displays a photo gallery in the terminal using Python.
 | 19 | Closed the frame with matching top and bottom borders, `print(frame + '=============' + frame)`, on my third logged attempt and with help (see below). | [pass, Dec 25, 8:44 AM ET](screenshots/step-19-pass.png) |
 | 20 | Passed both tests. The new code is hidden in this screenshot; see step 21. | [pass, Dec 25, 8:48 AM ET](screenshots/step-20-pass.png) |
 | 21 | My code now has a `cat_top` variable for the second picture and a line that prints it (added across steps 20 and 21). The quotes inside the string are written as `\'` so Python doesn't end the string early. | [pass, Dec 25, 8:50 AM ET](screenshots/step-21-pass.png), [full code](screenshots/step-21-code.png) |
-| 22 | Created `cat_bottom` for the cat's legs. The `\\\\` in the string prints as a single backslash. It isn't printed yet. | [pass, Dec 25, 8:53 AM ET](screenshots/step-22-pass.png), [full code](screenshots/step-22-code.png) |
+| 22 | Created `cat_bottom` for the cat's legs. The `\\` in the string prints as a single backslash. It isn't printed yet. | [pass, Dec 25, 8:53 AM ET](screenshots/step-22-pass.png), [full code](screenshots/step-22-code.png) |
 
 ## What tripped me up
 
