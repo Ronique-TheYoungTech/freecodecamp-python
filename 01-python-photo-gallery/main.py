@@ -1,5 +1,4 @@
 print('Welcome to my Python Photo Gallery')
 
-'(^_^)'
-
 person_face = '(^_^)'
+print(person_face)
