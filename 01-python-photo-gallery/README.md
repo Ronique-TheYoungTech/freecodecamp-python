@@ -30,11 +30,13 @@ Displays a photo gallery in the terminal using Python.
 | 13 | Added a comment on line 1 that says what the program does. This screenshot cuts off the start of the comment; the [step 14 one](screenshots/step-14-stuck.png) shows it. | [pass, Dec 24, 8:43 PM ET](screenshots/step-13-pass.png) |
 | 14 | Created the `frame` variable, on my second logged attempt (see below). The passing line is hidden in this screenshot; the variable shows up in the step 15 code. | [pass, Dec 24, 9:28 PM ET](screenshots/step-14-pass.png) |
 | 15 | Put the frame on both sides of the faces: `print(frame, person_face, person_face, frame)`. Lines below 9 are hidden in this screenshot, so `main.py` keeps the arms and legs lines from step 14. | [pass, Dec 24, 9:38 PM ET](screenshots/step-15-pass.png) |
-| 16 | Passed both tests. Line 9 is now `print(frame, person_arms, person_arms, frame)`, where the faces line was in step 15. Everything below it is hidden in this screenshot, so `main.py` still holds the step 15 code. | [pass, Dec 24, 9:50 PM ET](screenshots/step-16-pass.png) |
-| 17 | Joined the frame to a row of 13 equals signs with `+`: `print(frame + '=============')`. Everything below line 9 is hidden in this screenshot, so `main.py` still holds the step 15 code. | [pass, Dec 24, 9:53 PM ET](screenshots/step-17-pass.png) |
-| 18 | Line 9 is now an empty `print()`, which prints a blank line. Everything below it is hidden in this screenshot, so `main.py` still holds the step 15 code. | [pass, Dec 24, 10:05 PM ET](screenshots/step-18-pass.png) |
+| 16 | Passed both tests. Line 9 is now `print(frame, person_arms, person_arms, frame)`, where the faces line was in step 15. Everything below it is hidden in this screenshot. The [step 19 code](screenshots/step-19-stuck.png) shows the faces, arms and legs lines in order, each with the frame. | [pass, Dec 24, 9:50 PM ET](screenshots/step-16-pass.png) |
+| 17 | Joined the frame to a row of 13 equals signs with `+`: `print(frame + '=============')`. Everything below line 9 is hidden in this screenshot, and this line isn't in `main.py` yet. | [pass, Dec 24, 9:53 PM ET](screenshots/step-17-pass.png) |
+| 18 | Line 9 is now an empty `print()`, which prints a blank line. Everything below it is hidden in this screenshot, and this line isn't in `main.py` yet. | [pass, Dec 24, 10:05 PM ET](screenshots/step-18-pass.png) |
 
 ## What tripped me up
 
 - **Step 14 (the `frame` variable):** the checker showed 0 of 2 tests passing with `frame = '||'` on line 8, which looks the same as the line the test asks for. [Screenshot, Dec 24, 9:07 PM ET](screenshots/step-14-stuck.png)
   - **What changed:** when it passed at 9:28 PM, line 8 was empty, so the variable was no longer there. Its new position is hidden in the screenshot. In the step 15 code the variable is back on line 8, above the prints, so I can't say the position was the problem. Cause still unknown.
+- **Step 19 (top and bottom borders):** the test wants two `print(frame + '=============' + frame)` calls, one for each border. Mine showed 0 of 1 tests passing. Lines 9 and 10, above the faces, were empty, so the top border was missing. Anything below line 13 is hidden in the screenshot. [Screenshot, Dec 24, 10:08 PM ET](screenshots/step-19-stuck.png)
+  - **Status:** not passed yet.
