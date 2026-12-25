@@ -39,4 +39,6 @@ Displays a photo gallery in the terminal using Python.
 - **Step 14 (the `frame` variable):** the checker showed 0 of 2 tests passing with `frame = '||'` on line 8, which looks the same as the line the test asks for. [Screenshot, Dec 24, 9:07 PM ET](screenshots/step-14-stuck.png)
   - **What changed:** when it passed at 9:28 PM, line 8 was empty, so the variable was no longer there. Its new position is hidden in the screenshot. In the step 15 code the variable is back on line 8, above the prints, so I can't say the position was the problem. Cause still unknown.
 - **Step 19 (top and bottom borders):** the test wants two `print(frame + '=============' + frame)` calls, one for each border. Mine showed 0 of 1 tests passing. Lines 9 and 10, above the faces, were empty, so the top border was missing. Anything below line 13 is hidden in the screenshot. [Screenshot, Dec 24, 10:08 PM ET](screenshots/step-19-stuck.png)
+  - **Help:** I asked Claude how the code should look, and it showed me both border lines.
+  - **Second attempt:** both borders are in the right place, but the top one on line 10 has 12 equals signs instead of 13, so only one line matches the test. [Screenshot, Dec 24, 10:18 PM ET](screenshots/step-19-stuck-2.png)
   - **Status:** not passed yet.
