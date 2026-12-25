@@ -36,4 +36,4 @@ _Verified certification link will be added here on completion._
 
 ## Why
 
-I'm a network engineer (B.S. Network Management, CCNA). Python is a foundation for the network automation work in my other repos, so I'm building it through hands-on practice rather than leaning on generated code.
+I have a B.S. in Information Technology (Network Management) and I'm studying for the CCNA. Python is a foundation for the network automation work in my other repos, so I'm building it through hands-on practice rather than leaning on generated code.
