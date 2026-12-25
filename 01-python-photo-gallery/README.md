@@ -61,4 +61,5 @@ Displays a photo gallery in the terminal using Python.
   - **Second attempt:** the borders are now around the cat, on lines 21 and 24, but they have 13 equals signs. The test asks for 10. [Screenshot, Dec 25, 5:01 PM ET](screenshots/step-26-stuck-2.png)
   - **Fix:** 10 equals signs in both of the cat's borders. Passed Dec 25, 5:02 PM ET.
 - **Step 27 (labeling comments):** I wrote `# People photo` and `# Cat photo` correctly, but put them above the variables, on lines 4 and 11. The step asks for them above the `print()` calls that show each picture. The checker showed 0 of 2 tests passing. [Screenshot, Dec 25, 5:06 PM ET](screenshots/step-27-stuck.png)
+  - **Second attempt:** both comments are now directly above the right `print()` calls and look the same as the ones the test asks for, but it shows 0 of 2 passing. Steps 14 and 25 did the same thing. [Screenshot, Dec 25, 5:08 PM ET](screenshots/step-27-stuck-2.png)
   - **Status:** not passed yet.
