@@ -6,7 +6,7 @@ My work through the [freeCodeCamp](https://www.freecodecamp.org/learn) Python cu
 
 | # | Project | Type | Concepts | Status |
 |---|---------|------|----------|--------|
-| [01](01-python-photo-gallery/) | Build a Python Photo Gallery | Workshop | Python fundamentals applied in a guided photo-gallery project | In progress (steps 1–2 passed) |
+| [01](01-python-photo-gallery/) | Build a Python Photo Gallery | Workshop | Python fundamentals applied in a guided photo-gallery project | In progress (steps 1–3 passed) |
 | [02](02-report-card-printer/) | Build a Report Card Printer | Workshop | Primitive data types, `type()`, `isinstance()`, `print()` | Complete (all 10 steps) |
 | [03](03-employee-profile-generator/) | Build an Employee Profile Generator | Workshop | String concatenation, `+=`, `str()`, f-strings, slicing, reading errors | Complete |
 | [04](04-employee-profile-validator/) | Build an Employee Profile Validator | Workshop | String methods, searching, slicing, validation, string transformations | Complete |
@@ -18,7 +18,7 @@ My work through the [freeCodeCamp](https://www.freecodecamp.org/learn) Python cu
 
 ### 01 — Build a Python Photo Gallery
 
-The first workshop in the curriculum. I started it on Dec 23, 2026, after finishing project 06, and numbered it 01 to match the curriculum order. Steps 1 and 2 are passed.
+The first workshop in the curriculum. I started it on Dec 23, 2026, after finishing project 06, and numbered it 01 to match the curriculum order. Steps 1–3 are passed.
 
 ### 07 — Build a Travel Weather Planner
 
