@@ -9,6 +9,7 @@ frame = '||'
 
 cat_top = '(\'.\')__/'
 cat_bottom = '//\\'
+print(cat_bottom)
 
 print(frame + '=============' + frame)
 print(frame, person_face, person_face, frame)
