@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 25 of 44 steps passed
+**Status:** In progress, 26 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -40,6 +40,7 @@ Displays a photo gallery in the terminal using Python.
 | 23 | Printed `cat_bottom`. It passed, but I put the line above the first picture, so the cat's legs print at the top and its head prints at the bottom. | [pass, Dec 25, 8:54 AM ET](screenshots/step-23-pass.png), [full code](screenshots/step-23-code.png) |
 | 24 | Changed `cat_bottom` to four spaces, `//` and four backslashes, so the legs line up under the cat's body. Passed on my second logged attempt, with help (see below). The cat now prints in one piece. | [pass, Dec 25, 9:33 AM ET](screenshots/step-24-pass.png), [full code](screenshots/step-24-code.png) |
 | 25 | Put the frame on both sides of the cat. Passed after two logged attempts (see below). | No pass screenshot; the [step 26 screen](screenshots/step-26-stuck.png) shows I had moved on by Dec 25, 4:46 PM ET |
+| 26 | Closed the cat's frame with shorter top and bottom borders of 10 equals signs, on my third logged attempt and with help (see below). | [pass and full code, Dec 25, 5:02 PM ET](screenshots/step-26-pass.png) |
 
 ## What tripped me up
 
@@ -58,4 +59,4 @@ Displays a photo gallery in the terminal using Python.
 - **Step 26 (the cat's borders):** the checker showed 0 of 1 tests passing. I had added a second border above and below the people, on lines 14 and 19, and none around the cat. The test message isn't open in the screenshot. [Screenshot, Dec 25, 4:46 PM ET](screenshots/step-26-stuck.png)
   - **Help:** Claude showed me where the borders go and how to count their width.
   - **Second attempt:** the borders are now around the cat, on lines 21 and 24, but they have 13 equals signs. The test asks for 10. [Screenshot, Dec 25, 5:01 PM ET](screenshots/step-26-stuck-2.png)
-  - **Status:** not passed yet.
+  - **Fix:** 10 equals signs in both of the cat's borders. Passed Dec 25, 5:02 PM ET.
