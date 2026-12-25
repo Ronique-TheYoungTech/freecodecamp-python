@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 13 of 44 steps passed
+**Status:** In progress, 14 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -28,7 +28,9 @@ Displays a photo gallery in the terminal using Python.
 | 11 | Turned the welcome message into a comment by putting `#` in front of it. Python skips that line, so the message no longer prints. | [pass, Dec 24, 8:41 PM ET](screenshots/step-11-pass.png) |
 | 12 | Removed the `#`, so the welcome message prints again. | [pass, Dec 24, 8:42 PM ET](screenshots/step-12-pass.png) |
 | 13 | Added a comment on line 1 that says what the program does. This screenshot cuts off the start of the comment; the [step 14 one](screenshots/step-14-stuck.png) shows it. | [pass, Dec 24, 8:43 PM ET](screenshots/step-13-pass.png) |
+| 14 | Created the `frame` variable, on my second logged attempt (see below). The passing line is hidden in this screenshot, so it isn't in `main.py` yet. | [pass, Dec 24, 9:28 PM ET](screenshots/step-14-pass.png) |
 
 ## What tripped me up
 
-- **Step 14 (the `frame` variable):** the checker showed 0 of 2 tests passing with `frame = '||'` on line 8, which looks the same as the line the test asks for. Cause not found yet. [Screenshot, Dec 24, 9:07 PM ET](screenshots/step-14-stuck.png)
+- **Step 14 (the `frame` variable):** the checker showed 0 of 2 tests passing with `frame = '||'` on line 8, which looks the same as the line the test asks for. [Screenshot, Dec 24, 9:07 PM ET](screenshots/step-14-stuck.png)
+  - **What changed:** when it passed at 9:28 PM, line 8 was empty, so the variable was no longer there. Its new position is hidden in the screenshot. The likely cause is where I put the line, not what it said, but that isn't confirmed.
