@@ -57,4 +57,5 @@ Displays a photo gallery in the terminal using Python.
   - **Status:** passed later on Dec 25. I haven't recorded what fixed it.
 - **Step 26 (the cat's borders):** the checker showed 0 of 1 tests passing. I had added a second border above and below the people, on lines 14 and 19, and none around the cat. The test message isn't open in the screenshot. [Screenshot, Dec 25, 4:46 PM ET](screenshots/step-26-stuck.png)
   - **Help:** Claude showed me where the borders go and how to count their width.
+  - **Second attempt:** the borders are now around the cat, on lines 21 and 24, but they have 13 equals signs. The test asks for 10. [Screenshot, Dec 25, 5:01 PM ET](screenshots/step-26-stuck-2.png)
   - **Status:** not passed yet.
