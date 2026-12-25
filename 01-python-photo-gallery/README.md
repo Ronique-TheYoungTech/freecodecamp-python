@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 24 of 44 steps passed
+**Status:** In progress, 25 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -39,6 +39,7 @@ Displays a photo gallery in the terminal using Python.
 | 22 | Created `cat_bottom` for the cat's legs. The `\\` in the string prints as a single backslash. It isn't printed yet. | [pass, Dec 25, 8:53 AM ET](screenshots/step-22-pass.png), [full code](screenshots/step-22-code.png) |
 | 23 | Printed `cat_bottom`. It passed, but I put the line above the first picture, so the cat's legs print at the top and its head prints at the bottom. | [pass, Dec 25, 8:54 AM ET](screenshots/step-23-pass.png), [full code](screenshots/step-23-code.png) |
 | 24 | Changed `cat_bottom` to four spaces, `//` and four backslashes, so the legs line up under the cat's body. Passed on my second logged attempt, with help (see below). The cat now prints in one piece. | [pass, Dec 25, 9:33 AM ET](screenshots/step-24-pass.png), [full code](screenshots/step-24-code.png) |
+| 25 | Put the frame on both sides of the cat. Passed after two logged attempts (see below). | No pass screenshot; the [step 26 screen](screenshots/step-26-stuck.png) shows I had moved on by Dec 25, 4:46 PM ET |
 
 ## What tripped me up
 
@@ -53,4 +54,7 @@ Displays a photo gallery in the terminal using Python.
   - **Fix:** `cat_bottom = '    //\\\\'`. Passed Dec 25, 9:33 AM ET.
 - **Step 25 (framing the cat):** the checker showed 0 of 2 tests passing, although lines 21 and 22 look the same as the two lines it asks for. I had added them as new lines and left the old `print(cat_top)` and `print(cat_bottom)` above them, so the cat would print twice. [Screenshot, Dec 25, 9:42 AM ET](screenshots/step-25-stuck.png)
   - **Second attempt:** I removed the two old lines, so the cat prints once. The code runs and both lines still look the same as the ones the test asks for, but it shows 0 of 2 passing. [Screenshot, Dec 25, 9:48 AM ET](screenshots/step-25-stuck-2.png)
-  - **Status:** not passed yet, cause not confirmed.
+  - **Status:** passed later on Dec 25. I haven't recorded what fixed it.
+- **Step 26 (the cat's borders):** the checker showed 0 of 1 tests passing. I had added a second border above and below the people, on lines 14 and 19, and none around the cat. The test message isn't open in the screenshot. [Screenshot, Dec 25, 4:46 PM ET](screenshots/step-26-stuck.png)
+  - **Help:** Claude showed me where the borders go and how to count their width.
+  - **Status:** not passed yet.
