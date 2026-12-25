@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 18 of 44 steps passed
+**Status:** In progress, 19 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -31,8 +31,9 @@ Displays a photo gallery in the terminal using Python.
 | 14 | Created the `frame` variable, on my second logged attempt (see below). The passing line is hidden in this screenshot; the variable shows up in the step 15 code. | [pass, Dec 24, 9:28 PM ET](screenshots/step-14-pass.png) |
 | 15 | Put the frame on both sides of the faces: `print(frame, person_face, person_face, frame)`. Lines below 9 are hidden in this screenshot, so `main.py` keeps the arms and legs lines from step 14. | [pass, Dec 24, 9:38 PM ET](screenshots/step-15-pass.png) |
 | 16 | Passed both tests. Line 9 is now `print(frame, person_arms, person_arms, frame)`, where the faces line was in step 15. Everything below it is hidden in this screenshot. The [step 19 code](screenshots/step-19-stuck.png) shows the faces, arms and legs lines in order, each with the frame. | [pass, Dec 24, 9:50 PM ET](screenshots/step-16-pass.png) |
-| 17 | Joined the frame to a row of 13 equals signs with `+`: `print(frame + '=============')`. Everything below line 9 is hidden in this screenshot, and this line isn't in `main.py` yet. | [pass, Dec 24, 9:53 PM ET](screenshots/step-17-pass.png) |
-| 18 | Line 9 is now an empty `print()`, which prints a blank line. Everything below it is hidden in this screenshot, and this line isn't in `main.py` yet. | [pass, Dec 24, 10:05 PM ET](screenshots/step-18-pass.png) |
+| 17 | Joined the frame to a row of 13 equals signs with `+`: `print(frame + '=============')`. Everything below line 9 is hidden in this screenshot. Step 19 replaced this line with the full border. | [pass, Dec 24, 9:53 PM ET](screenshots/step-17-pass.png) |
+| 18 | Line 9 is now an empty `print()`, which prints a blank line. Everything below it is hidden in this screenshot. The [step 19 code](screenshots/step-19-stuck-2.png) no longer has this line, so it isn't in `main.py`. | [pass, Dec 24, 10:05 PM ET](screenshots/step-18-pass.png) |
+| 19 | Closed the frame with matching top and bottom borders, `print(frame + '=============' + frame)`, on my third logged attempt and with help (see below). | [pass, Dec 25, 8:44 AM ET](screenshots/step-19-pass.png) |
 
 ## What tripped me up
 
@@ -41,4 +42,4 @@ Displays a photo gallery in the terminal using Python.
 - **Step 19 (top and bottom borders):** the test wants two `print(frame + '=============' + frame)` calls, one for each border. Mine showed 0 of 1 tests passing. Lines 9 and 10, above the faces, were empty, so the top border was missing. Anything below line 13 is hidden in the screenshot. [Screenshot, Dec 24, 10:08 PM ET](screenshots/step-19-stuck.png)
   - **Help:** I asked Claude how the code should look, and it showed me both border lines.
   - **Second attempt:** both borders are in the right place, but the top one on line 10 has 12 equals signs instead of 13, so only one line matches the test. [Screenshot, Dec 24, 10:18 PM ET](screenshots/step-19-stuck-2.png)
-  - **Status:** not passed yet.
+  - **Fix:** 13 equals signs in both borders. Passed Dec 25, 8:44 AM ET.
