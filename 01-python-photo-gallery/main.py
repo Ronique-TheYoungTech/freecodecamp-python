@@ -1,4 +1,5 @@
 # Python program to display a photo gallery in the terminal
+print('-' * 34)
 print('\nWelcome to my Python Photo Gallery\n')
 
 person_face = '(^_^)'
