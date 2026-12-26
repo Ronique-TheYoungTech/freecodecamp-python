@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 27 of 44 steps passed
+**Status:** In progress, 28 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -42,6 +42,7 @@ Displays a photo gallery in the terminal using Python.
 | 25 | Put the frame on both sides of the cat. Passed after two logged attempts (see below). | No pass screenshot; the [step 26 screen](screenshots/step-26-stuck.png) shows I had moved on by Dec 25, 4:46 PM ET |
 | 26 | Closed the cat's frame with shorter top and bottom borders of 10 equals signs, on my third logged attempt and with help (see below). | [pass and full code, Dec 25, 5:02 PM ET](screenshots/step-26-pass.png) |
 | 27 | Labeled each picture's `print()` calls with a comment, `# People photo` and `# Cat photo`. Passed on my laptop after the phone app kept rejecting it (see below). | [pass, Dec 25, 5:20 PM ET](screenshots/step-27-pass.png), [full code](screenshots/step-27-stuck-3.png) |
+| 28 | Put `\n` at the start and end of the welcome message, so it prints with a blank line above and below it. Back on the phone app, and it passed there. Everything below line 17 is hidden in this screenshot, so `main.py` keeps those lines from step 27. | [pass, Dec 26, 5:23 PM ET](screenshots/step-28-pass.png) |
 
 ## What tripped me up
 
