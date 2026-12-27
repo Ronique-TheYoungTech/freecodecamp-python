@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 34 of 44 steps passed
+**Status:** In progress, 36 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -48,7 +48,9 @@ Displays a photo gallery in the terminal using Python.
 | 31 | Completed step 31. | [pass, Dec 27](screenshots/b526dc18415689c5380aac56d1e4d1aef85595ebb4a70be724dc39650a086209.jpg) | 
 | 32 | Completed step 32. | [pass, Dec 27](screenshots/5832fa1b75ba37de735164580223c7ef4066fd326a7eda41c3ae5e3c241e1b9c.jpg) | 
 | 33 | Completed step 33. | [pass, Dec 27, 1:30 PM ET](screenshots/b868f931d52320022e4f99a0513701b470952d8391a87ad167b9c97a94aff2a4.jpg) [code](screenshots/9da8be8944df9a215bde48deb35a2d4d46721d3ccd67ce5f7973b0be008dc072.jpg) | 
-| 34 | Completed step 34. | [code, Dec 27](screenshots/d5bb7afaf0e53c9118e1996560ea22224f9c98c0b55efa65295dca1b0ed09d64.jpg) [pass](screenshots/2dd287702b27a875913acae1a769f7d4e2ff34a2401127161a22a60284cce516.jpg) |
+| 34 | Completed step 34. | [code, Dec 27](screenshots/d5bb7afaf0e53c9118e1996560ea22224f9c98c0b55efa65295dca1b0ed09d64.jpg) [pass](screenshots/2dd287702b27a875913acae1a769f7d4e2ff34a2401127161a22a60284cce516.jpg) | 
+| 35 | Completed step 35. | [pass, Dec 27](screenshots/20f4ddba347ab869010b9ed5b71f21b7a477bd8e34f8e9a5b4050686c2d670df.jpg) [code](screenshots/33155eec6b43c18351aae767b7eded09a0bc936b5beda46ddf5122d3703044c5.jpg) | 
+| 36 | Completed step 36. | [pass, Dec 27](screenshots/2575b5ce84048af438ae4be7478fd4f13bbed49e8a1e5a6cee244a8e7dcd7d71.jpg) [code](screenshots/6a16c655012c61e2ef4a460a0e66587c3a519750a9b5743a3bd96c4c26ed97f9.jpg) |
 
 ## What tripped me up
 
