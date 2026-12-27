@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 29 of 44 steps passed
+**Status:** In progress, 30 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -68,3 +68,5 @@ Displays a photo gallery in the terminal using Python.
   - **Third attempt:** same comments in the same places after the code was cleaned up, still 0 of 2 in the phone app. [Screenshot, Dec 25, 5:15 PM ET](screenshots/step-27-stuck-3.png)
   - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
   - **Fix:** I switched to freeCodeCamp's website on my laptop, and it passed Dec 25, 5:20 PM ET.
+
+| 30 | Printed a matching line of 34 dashes after the welcome message with `print('-' * 34 + '\\n')`. The `+` joins the repeated-dash string to a newline, leaving a clean separator before the gallery. | [pass, Dec 27, 1:03 PM ET](screenshots/step-30-pass.png) |
