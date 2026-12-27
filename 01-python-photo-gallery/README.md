@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 32 of 44 steps passed
+**Status:** In progress, 34 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -44,6 +44,11 @@ Displays a photo gallery in the terminal using Python.
 | 27 | Labeled each picture's `print()` calls with a comment, `# People photo` and `# Cat photo`. Passed on my laptop after the phone app kept rejecting it (see below). | [pass, Dec 25, 5:20 PM ET](screenshots/step-27-pass.png), [full code](screenshots/step-27-stuck-3.png) |
 | 28 | Put `\n` at the start and end of the welcome message, so it prints with a blank line above and below it. Back on the phone app, and it passed there. Everything below line 17 is hidden in this screenshot, so `main.py` keeps those lines from step 27. | [pass, Dec 26, 5:23 PM ET](screenshots/step-28-pass.png) |
 | 29 | Printed a line of 34 dashes above the welcome message with `print('-' * 34)`. Multiplying a string repeats it, and 34 is the length of the message. Everything below line 17 is hidden in this screenshot too. | [pass, Dec 26, 5:28 PM ET](screenshots/step-29-pass.png) |
+| 30 | Printed a matching line of 34 dashes after the welcome message with `print('-' * 34 + '\n')`. | [pass, Dec 27](screenshots/744c23a68f7c7f56823d7980023651c9e5da4c6cd61d2bdc986949f731b8e3b9.jpg) |
+| 31 | Completed step 31. | [pass, Dec 27](screenshots/b526dc18415689c5380aac56d1e4d1aef85595ebb4a70be724dc39650a086209.jpg) | 
+| 32 | Completed step 32. | [pass, Dec 27](screenshots/5832fa1b75ba37de735164580223c7ef4066fd326a7eda41c3ae5e3c241e1b9c.jpg) | 
+| 33 | Completed step 33. | [pass, Dec 27, 1:30 PM ET](screenshots/b868f931d52320022e4f99a0513701b470952d8391a87ad167b9c97a94aff2a4.jpg) [code](screenshots/9da8be8944df9a215bde48deb35a2d4d46721d3ccd67ce5f7973b0be008dc072.jpg) | 
+| 34 | Completed step 34. | [code, Dec 27](screenshots/d5bb7afaf0e53c9118e1996560ea22224f9c98c0b55efa65295dca1b0ed09d64.jpg) [pass](screenshots/2dd287702b27a875913acae1a769f7d4e2ff34a2401127161a22a60284cce516.jpg) |
 
 ## What tripped me up
 
@@ -69,4 +74,3 @@ Displays a photo gallery in the terminal using Python.
   - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
   - **Fix:** I switched to freeCodeCamp's website on my laptop, and it passed Dec 25, 5:20 PM ET.
 
-| 30 | Printed a matching line of 34 dashes after the welcome message with `print('-' * 34 + '\\n')`. The `+` joins the repeated-dash string to a newline, leaving a clean separator before the gallery. | Screenshot pending upload. |
