@@ -69,4 +69,4 @@ Displays a photo gallery in the terminal using Python.
   - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
   - **Fix:** I switched to freeCodeCamp's website on my laptop, and it passed Dec 25, 5:20 PM ET.
 
-| 30 | Printed a matching line of 34 dashes after the welcome message with `print('-' * 34 + '\\n')`. The `+` joins the repeated-dash string to a newline, leaving a clean separator before the gallery. | [pass, Dec 27, 1:03 PM ET](screenshots/step-30-pass.png) |
+| 30 | Printed a matching line of 34 dashes after the welcome message with `print('-' * 34 + '\\n')`. The `+` joins the repeated-dash string to a newline, leaving a clean separator before the gallery. | Screenshot pending upload. |
