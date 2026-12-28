@@ -1,7 +1,7 @@
 # 01 — Build a Python Photo Gallery
 
 **Type:** Workshop (guided)
-**Status:** In progress, 43 of 44 steps passed
+**Status:** Completed, 44 of 44 steps passed
 **Started:** Dec 23, 2026
 **Course:** freeCodeCamp, Python Programming Fundamentals
 
@@ -58,6 +58,7 @@ Displays a photo gallery in the terminal using Python.
 | 41 | Completed step 41. | [pass, Dec 27](screenshots/377a17ef976aafa078c1b09aa4837c314baf54ea9dc9d683139d65a399d73f00.jpg) | 
 | 42 | Completed step 42. | [pass, Dec 27](screenshots/a8fe8e289bebf9893c215c9823d6ec41e248be6e139fd4b22f3766f81d624027.jpg) | 
 | 43 | Completed step 43. | [pass, Dec 27](screenshots/dc3bd760578e7dcf035bcca49d809ca055a54d83f1e1e78aa427aba038cd6651.jpg) |
+| 44 | Completed step 44. | [pass, Dec 27](screenshots/193959413fe15f91ff754bbafacb960825b5d89592ce225e9e58404fcb149b23.jpg) |
 
 ## What tripped me up
 
@@ -83,3 +84,4 @@ Displays a photo gallery in the terminal using Python.
   - **What Claude found:** it typed the same code into step 27 on freeCodeCamp's website, without signing in, and the code passed. That points to the phone app, not my code.
   - **Fix:** I switched to freeCodeCamp's website on my laptop, and it passed Dec 25, 5:20 PM ET.
 
+**Completion proof:** [progress screenshot, Dec 27](screenshots/progress/2d6a1a96206142b1f75df0786bc449b7f948e281bbcc524d70030625023be92d.jpg)
