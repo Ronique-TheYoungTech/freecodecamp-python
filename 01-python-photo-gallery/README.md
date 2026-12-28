@@ -52,7 +52,8 @@ Displays a photo gallery in the terminal using Python.
 | 35 | Completed step 35. | [pass, Dec 27](screenshots/20f4ddba347ab869010b9ed5b71f21b7a477bd8e34f8e9a5b4050686c2d670df.jpg) [code](screenshots/33155eec6b43c18351aae767b7eded09a0bc936b5beda46ddf5122d3703044c5.jpg) | 
 | 36 | Completed step 36. | [pass, Dec 27](screenshots/2575b5ce84048af438ae4be7478fd4f13bbed49e8a1e5a6cee244a8e7dcd7d71.jpg) [code](screenshots/6a16c655012c61e2ef4a460a0e66587c3a519750a9b5743a3bd96c4c26ed97f9.jpg) | 
 | 37 | Completed step 37. | [code, Dec 27](screenshots/2528fba614e866c8cdfdb77a14db3e3336498c0dcc13e76605ce2e287d664063.jpg) [pass](screenshots/bebcc38a06bc8be42c90301852526f49d6537d5f3fbef69818442307bd6ff19e.jpg) | 
-| 38 | Stuck on step 38 — not passed yet. | [instructions/tests, Dec 27](screenshots/f0b378990c29641c25ed5488771f0bd538fa6ddd6b58fc881b5f3393ea9522fe.jpg) [code/tests](screenshots/a0f8917d377308dc7506790b124da66aca6056742093301c3f98f77c1aa68128.jpg) |
+| 38 | Stuck on step 38 — not passed yet. | [instructions/tests, Dec 27](screenshots/f0b378990c29641c25ed5488771f0bd538fa6ddd6b58fc881b5f3393ea9522fe.jpg) [code/tests](screenshots/a0f8917d377308dc7506790b124da66aca6056742093301c3f98f77c1aa68128.jpg) | 
+| 39 | Stuck on step 39 — not passed yet. | [stuck, Dec 27](screenshots/a4d5f84201884717d9223b974262543f97d095421cd50240ab4c2db43a5587ce.jpg) |
 
 ## What tripped me up
 
